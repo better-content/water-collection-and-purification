@@ -1,6 +1,8 @@
 package com.bettercontent.betterdrinkingwater;
 
 import com.mojang.authlib.GameProfile;
+import dev.ghen.thirst.api.ThirstHelper;
+import dev.ghen.thirst.content.purity.WaterPurity;
 import dev.ghen.thirst.foundation.common.capability.ModCapabilities;
 import net.minecraft.gametest.framework.GameTest;
 import net.minecraft.gametest.framework.GameTestHelper;
@@ -14,12 +16,17 @@ import net.minecraft.world.effect.MobEffects;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionUtils;
+import net.minecraft.world.item.alchemy.Potions;
 import net.minecraftforge.common.util.FakePlayerFactory;
 import net.minecraftforge.event.TickEvent;
 import net.minecraftforge.event.entity.player.PlayerEvent;
+import net.minecraftforge.fluids.FluidStack;
 import net.minecraftforge.gametest.PrefixGameTestTemplate;
 import net.minecraftforge.registries.ForgeRegistries;
 import top.theillusivec4.curios.api.CuriosApi;
+import top.theillusivec4.curios.common.inventory.container.CuriosContainer;
+import top.theillusivec4.curios.common.inventory.container.CuriosContainerV2;
 
 import java.util.List;
 import java.util.UUID;
@@ -41,11 +48,80 @@ public final class BeverageGameTests {
                 helper.assertTrue(profile.available() && DrinkCatalogue.find(stack) != null && WaterSources.accepts(stack),
                         "Real upstream item and all its effects must load: " + profile.id());
                 var debit = WaterSources.debit(player(helper), stack);
-                helper.assertTrue(debit != null && debit.portion().beverage() != null,
+                helper.assertTrue(debit != null && debit.portion().beverage() != null
+                                && debit.portion().purity() == WaterPurity.MAX_PURITY,
                         "Real upstream item must buy a validated beverage: " + profile.id());
                 helper.assertTrue(stack.getCount() == 1 && debit.remaining().isEmpty(),
                         "Debit planning must copy rather than mutate native input: " + profile.id());
             }
+        }
+        helper.succeed();
+    }
+
+    @GameTest(templateNamespace = WaterSurvival.MOD_ID, template = "empty")
+    public static void quickMoveSkipsOnlyDirtyBottlesInBothCuriosMenus(GameTestHelper helper) {
+        for (boolean paged : new boolean[]{false, true}) {
+            var player = player(helper);
+            var inventory = player.getInventory();
+            var menu = paged ? new CuriosContainerV2(1, inventory) : new CuriosContainer(1, inventory);
+            var water = CuriosApi.getCuriosInventory(player).resolve().orElseThrow()
+                    .getStacksHandler(WaterBottleCurio.SLOT).orElseThrow().getStacks();
+            for (int quality = -1; quality <= 3; quality++) {
+                var bottle = PotionUtils.setPotion(new ItemStack(Items.POTION, 2), Potions.WATER);
+                if (quality >= 0) bottle.getOrCreateTag().putInt("Purity", quality);
+                helper.assertTrue(water.isItemValid(0, bottle), "Manual bottle placement must remain available");
+                inventory.setItem(9, bottle.copy());
+                menu.quickMoveStack(player, 9);
+                boolean pure = quality == WaterPurity.MAX_PURITY;
+                var equipped = water.getStackInSlot(0);
+                var hotbar = inventory.getItem(0);
+                helper.assertTrue(inventory.getItem(9).isEmpty() && (pure ? hotbar : equipped).isEmpty()
+                                && ItemStack.matches(bottle, pure ? equipped : hotbar),
+                        "Quick move must send only purified bottles to Curios: purity=" + quality + ", paged=" + paged);
+                inventory.setItem(0, ItemStack.EMPTY);
+                water.setStackInSlot(0, ItemStack.EMPTY);
+            }
+            var tea = item("farmersrespite:green_tea");
+            tea.getOrCreateTag().putInt("Purity", 0);
+            inventory.setItem(9, tea.copy());
+            menu.quickMoveStack(player, 9);
+            helper.assertTrue(inventory.getItem(9).isEmpty() && ItemStack.matches(tea, water.getStackInSlot(0)),
+                    "Beverage quick equip must ignore stale water purity");
+        }
+        helper.succeed();
+    }
+
+    @GameTest(templateNamespace = WaterSurvival.MOD_ID, template = "empty")
+    public static void nonWaterHydrationIsAlwaysPurified(GameTestHelper helper) {
+        var player = player(helper);
+        for (var stack : List.of(item("farmersrespite:green_tea"), item("farmersrespite:purulent_tea"),
+                item("brewinandchewin:beer"), item("better_drinking_water:apple_juice"), new ItemStack(Items.MELON_SLICE),
+                PotionUtils.setPotion(new ItemStack(Items.POTION), Potions.HEALING))) {
+            for (int quality = -1; quality <= 2; quality++) {
+                if (quality >= 0) stack.getOrCreateTag().putInt("Purity", quality);
+                var original = stack.copy();
+                helper.assertTrue(WaterPurity.getPurity(stack) == WaterPurity.MAX_PURITY
+                                && ThirstHelper.getPurity(stack) == WaterPurity.MAX_PURITY
+                                && WaterPurity.givePurityEffects(player, stack) && player.getActiveEffects().isEmpty()
+                                && ItemStack.matches(original, stack),
+                        "Non-water purity checks must be safe and read-only: " + WaterSources.id(stack));
+            }
+            helper.assertTrue(WaterPurity.addPurity(stack, 0).getTag().getInt("Purity") == WaterPurity.MAX_PURITY,
+                    "Brewing must not write dirty beverage tags: " + WaterSources.id(stack));
+        }
+        helper.succeed();
+    }
+
+    @GameTest(templateNamespace = WaterSurvival.MOD_ID, template = "empty")
+    public static void finishedKettleAndKegFluidsCannotInheritDirtyWater(GameTestHelper helper) {
+        for (String id : List.of("farmersrespite:green_tea", "brewinandchewin:beer")) {
+            var fluid = new FluidStack(ForgeRegistries.FLUIDS.getValue(new ResourceLocation(id)), 250);
+            fluid.getOrCreateTag().putInt("Purity", 0);
+            helper.assertTrue(WaterPurity.getPurity(fluid) == WaterPurity.MAX_PURITY
+                            && fluid.getTag().getInt("Purity") == 0,
+                    "A stale tag must not make a finished drink dirty or mutate its tank: " + id);
+            helper.assertTrue(WaterPurity.addPurity(fluid, 0).getTag().getInt("Purity") == WaterPurity.MAX_PURITY,
+                    "Finished drink fluid must always be written purified: " + id);
         }
         helper.succeed();
     }

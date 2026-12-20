@@ -58,12 +58,11 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
 
     @Override public java.util.Map<String, Double> plantGains(net.minecraft.world.item.ItemStack stack) {
         String id = net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem()).toString();
-        java.util.Map<String, Double> gains = new java.util.LinkedHashMap<>(plantSources(id));
-        double sugar = com.bettercontent.betterdrinkingwater.PlantDrinks.nutrient(id, SUGAR);
-        gains = new java.util.LinkedHashMap<>(new ServingVectors.SourceServing(gains).canonicalIngredient(sugar, 0).gains());
-        double units = SpiceBridge.resolveUnits(null, stack);
-        if (units > 0) gains.put("spice", SpiceBridge.dietGain(units));
-        return java.util.Map.copyOf(gains);
+        return java.util.Map.copyOf(plantSources(id));
+    }
+
+    @Override public double plantSugar(net.minecraft.world.item.ItemStack stack) {
+        return PlantDrinks.nutrient(net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem()).toString(), SUGAR);
     }
 
     @Override public double alcoholPotency(String itemId) {
@@ -71,16 +70,16 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
                 .getOrDefault(itemId, 0.0);
     }
 
-    @Override public double alcoholReduction(double alcohol, double carbs) {
-        return AlcoholPolicy.reduction(alcohol, carbs);
+    @Override public double alcoholReduction(double alcohol, double sugar) {
+        return AlcoholPolicy.reduction(alcohol, sugar);
     }
 
-    @Override public double alcoholImpairment(double alcohol, double carbs) {
-        return AlcoholPolicy.impairment(alcohol, carbs);
+    @Override public double alcoholImpairment(double alcohol, double sugar) {
+        return AlcoholPolicy.impairment(alcohol, sugar);
     }
 
-    @Override public double tickAlcohol(double alcohol, double carbs) {
-        return AlcoholPolicy.clearance(alcohol, carbs);
+    @Override public double tickAlcohol(double alcohol, double sugar) {
+        return AlcoholPolicy.clearance(alcohol, sugar);
     }
 
     @Override public void updateBlackout(net.minecraft.server.level.ServerPlayer player,
@@ -98,8 +97,8 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
     @Override public void applyNativeAlcohol(net.minecraft.server.level.ServerPlayer player,
             net.minecraft.world.item.ItemStack consumed,
             com.bettercontent.bettersurvivalphysiology.metabolism.MetabolicState state) {
-        DietBridge.awardAlcohol(player, ConsumableProfiles.alcohol(consumed));
-        float load = DietBridge.snapshot(player).alcohol();
+        state.consume(0, 0, ConsumableProfiles.alcohol(consumed));
+        float load = state.alcohol;
         if (AlcoholPolicy.blackout(load)) {
             updateBlackout(player, state, load);
             SalienceEvents.alcoholBlackoutActivated(player);
@@ -112,7 +111,7 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
 
     private static java.util.Map<String, Double> plantSources(String id) {
         java.util.Map<String, Double> source = new java.util.LinkedHashMap<>();
-        for (String name : java.util.List.of("proteins", "grains", "fruits", "sugars", "vegetables", "dairy")) {
+        for (String name : java.util.List.of("proteins", "grains", "fruits", "vegetables", "dairy")) {
             double dose = com.bettercontent.betterdrinkingwater.PlantDrinks.nutrient(id, name);
             if (dose > 0) source.put(name, dose);
         }
@@ -138,11 +137,8 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
         String drinkId = net.minecraft.core.registries.BuiltInRegistries.ITEM.getKey(stack.getItem()).toString();
         if (com.bettercontent.betterdrinkingwater.PlantDrinks.contains(drinkId)) {
             // Authored 250 mB entitlements. No native whole-food/Diet finish callback is replayed.
-            // Plant metadata is one ingredient with source-label overlaps. Collapse to the
-            // canonical five BEFORE fractions, then keep the exact captured entitlement.
-            double sugar = com.bettercontent.betterdrinkingwater.PlantDrinks.nutrient(drinkId, SUGAR);
-            var canonical = new ServingVectors.SourceServing(plantSources(drinkId)).canonicalIngredient(sugar, 0);
-            canonical.gains().forEach((group, amount) -> gains.putDouble(group, BeverageNutrition.boundedGain(amount)));
+            event.nutrition().putDouble(SUGAR, PlantDrinks.nutrient(drinkId, SUGAR));
+            plantSources(drinkId).forEach((group, amount) -> gains.putDouble(group, BeverageNutrition.boundedGain(amount)));
         } else if (stack.is(Items.MILK_BUCKET)) {
             // Explicit physiology award, not an additional native Diet award.
             ServingVectors.milk().gains().forEach(gains::putDouble);
@@ -155,33 +151,24 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
                         gains.putDouble(ordinary.id, BeverageNutrition.boundedGain(serving.get(ordinary.id)));
                 }
             });
-            // Capture once, before payment. Canonical native Carb amounts already represent
-            // the sugar-bearing source; no second hidden sugar balance can be awarded.
-            if (!gains.contains("carbs")) resolved.ifPresent(serving -> {
-                double carbs = ConsumableProfiles.servingSugar(stack, serving);
-                if (carbs > 0) gains.putDouble("carbs", BeverageNutrition.boundedGain(carbs));
-            });
+            resolved.ifPresent(serving -> event.nutrition().putDouble(SUGAR, ConsumableProfiles.servingSugar(stack, serving)));
         }
         // Other groups retain their established fractional entitlement. Spice is captured before payment,
         // then paid consumed portions settle against this dose, never the later held item.
-        gains.remove("spice");
         double units = SpiceBridge.resolveUnits(event.player(), stack);
         if (units > 0) {
             gains.putDouble(BeverageSpiceDose.MANTISSA, BeverageSpiceDose.mantissa(units));
             gains.putDouble(BeverageSpiceDose.EXPONENT, BeverageSpiceDose.exponent(units));
         }
         double alcohol = BeverageNutrition.boundedGain(ConsumableProfiles.alcohol(stack));
-        if (alcohol > 0) gains.putDouble("alcohol", Math.max(gains.getDouble("alcohol"), alcohol));
         event.nutrition().put(DIET, gains);
-        event.nutrition().putDouble(ALCOHOL, 0.0); // legacy profile scalar is not a second award
+        event.nutrition().putDouble(ALCOHOL, alcohol);
         event.nutrition().putBoolean(EDIBLE, stack.isEdible());
         event.nutrition().putString(ITEM, net.minecraft.core.registries.BuiltInRegistries.ITEM
                 .getKey(stack.getItem()).toString());
     }
 
-    /** Only the real consumer resolves paid original sources. One native Diet result
-     * is already canonical; each source mirror is merged before distinct sources
-     * are summed, and only the final per-cup amount is bounded. */
+    /** Sum paid source nutrients and effect doses separately before dividing by cup yield. */
     private static void nativeDrinkProfile(BeverageEvents.Profile event,
             com.bettercontent.betterdrinkingwater.NativeDrinkFacts.Receipt paid) {
         if (!paid.complete()) return; // Explicitly unresolved, not a zero profile.
@@ -189,16 +176,15 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
         sources.add(paid.base());
         for (var input : paid.inputs()) sources.add(input.original());
         java.util.Map<String, Double> whole = new java.util.HashMap<>();
-        double spiceUnits = 0;
+        double spiceUnits = 0, sugar = 0, alcohol = 0;
         for (var source : sources) {
             java.util.Map<String, Double> canonical;
             if (source.is(Items.MILK_BUCKET)) canonical = ServingVectors.milk().gains();
             else canonical = ConsumableProfiles.dietGains(event.player(), source)
                     .orElseThrow(() -> new IllegalStateException("Unresolved paid native drink Diet source"));
-            var serving = new ServingVectors.CanonicalServing(canonical).resolveNativeMirrors(
-                    ConsumableProfiles.servingSugar(source, canonical), ConsumableProfiles.alcohol(source));
-            whole = new java.util.HashMap<>(NativePaidBatch.add(
-                    whole, serving.gains()));
+            sugar += ConsumableProfiles.servingSugar(source, canonical);
+            alcohol += ConsumableProfiles.alcohol(source);
+            whole = NativePaidBatch.add(whole, canonical);
             spiceUnits += SpiceBridge.resolveUnits(event.player(), source);
         }
         if (!Double.isFinite(spiceUnits) || spiceUnits < 0)
@@ -211,7 +197,8 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
         gains.putDouble(BeverageSpiceDose.EXPONENT, BeverageSpiceDose.exponent(perCupUnits));
         result.putString("vector_type", "canonical_five");
         result.put(DIET, gains);
-        result.putDouble(SUGAR, 0); result.putDouble(ALCOHOL, 0);
+        result.putDouble(SUGAR, BeverageNutrition.boundedGain(sugar / paid.yield()));
+        result.putDouble(ALCOHOL, BeverageNutrition.boundedGain(alcohol / paid.yield()));
         result.putBoolean(EDIBLE, false);
         result.putString(ITEM, com.bettercontent.betterdrinkingwater.WaterSources.id(event.stack()));
         event.nutrition().merge(result);
@@ -232,29 +219,30 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
         }
         var player = event.player();
         var state = MetabolicStateStore.get(player);
+        if (player.isCreative() || player.isSpectator()) return;
         if (state.blackout) {
             RuntimeDiagnostics.playerEvent(player, "beverage.release", "rejected", "blackout_defense"); return;
         } // Defensive: engine checks before purchase and paid release too.
         var before = DietBridge.snapshot(player);
-        double sugarBefore = before.carbs(), alcoholBefore = before.alcohol();
+        double sugarBefore = before.sugar(), alcoholBefore = before.alcohol();
         CompoundTag nutrition = event.nutrition();
         CompoundTag gains = nutrition.getCompound(DIET);
         if (gains.contains(BeverageSpiceDose.MANTISSA) != gains.contains(BeverageSpiceDose.EXPONENT))
             throw new IllegalArgumentException("Incomplete captured Spice dose");
         double wholeUnits = BeverageSpiceDose.decode(gains.getDouble(BeverageSpiceDose.MANTISSA), gains.getDouble(BeverageSpiceDose.EXPONENT));
-        double portionUnits = !player.isCreative() && !player.isSpectator()
-                ? wholeUnits * BeverageNutrition.fraction(event.from(), event.to()) : 0;
+        double portionUnits = wholeUnits * BeverageNutrition.fraction(event.from(), event.to());
         java.util.Map<String, Double> paid = new java.util.HashMap<>();
         for (NutritionSnapshot.Group group : NutritionSnapshot.Group.values()) {
-            if (group == NutritionSnapshot.Group.SPICE) continue; // paid units are not an item preview
             double amount = BeverageNutrition.award(gains.getDouble(group.id), event.from(), event.to());
             if (amount > 0) paid.put(group.id, amount);
         }
         var portion = new com.bettercontent.bettersurvivalphysiology.nutrition.CommittedDietIntake.Portion(
-                new ServingVectors.CanonicalServing(paid), portionUnits);
+                new ServingVectors.CanonicalServing(paid), portionUnits,
+                BeverageNutrition.award(nutrition.getDouble(SUGAR), event.from(), event.to()),
+                BeverageNutrition.award(nutrition.getDouble(ALCOHOL), event.from(), event.to()));
         var diet = DietBridge.tracker(player);
         if (diet.isPresent() && diet.get().isActive()) {
-            var id = event.to() == 1.0 && !gains.isEmpty()
+            var id = event.to() == 1.0 && (!gains.isEmpty() || portion.sugar() > 0 || portion.alcohol() > 0)
                     ? net.minecraft.resources.ResourceLocation.tryParse(nutrition.getString(ITEM)) : null;
             com.bettercontent.bettersurvivalphysiology.nutrition.CommittedDietIntake.commit(
                     player, portion, nutrition.getBoolean(EDIBLE), event.to() == 1.0, id);
@@ -266,7 +254,7 @@ public final class PhysiologyBeverages implements com.bettercontent.bettersurviv
         if (portionUnits > 0) SpiceBridge.applyCompletedUnits(player, portionUnits);
         if (RuntimeDiagnostics.LOG.enabled("beverage")) {
             NutritionSnapshot settled = DietBridge.snapshot(player);
-            double sugarAfter = settled.carbs(), alcoholAfter = settled.alcohol();
+            double sugarAfter = settled.sugar(), alcoholAfter = settled.alcohol();
             com.bettercontent.bettersurvivalphysiology.diagnostics.FeatureObservation.release(RuntimeDiagnostics.LOG,
                 () -> new PlaytestLog.Context("server", player.level().dimension().location().toString(),
                     player.level().getGameTime(), player.getUUID().toString(), ""),

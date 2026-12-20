@@ -1,11 +1,14 @@
 package com.bettercontent.betterdrinkingwater;
 
 import com.bettercontent.betterdrinkingwater.api.ServingHydration;
+import dev.ghen.thirst.api.ThirstHelper;
 import dev.ghen.thirst.content.purity.WaterPurity;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
+import net.minecraft.world.item.alchemy.PotionUtils;
+import net.minecraft.world.item.alchemy.Potions;
 import net.minecraft.world.level.material.Fluids;
 import net.minecraftforge.common.capabilities.ForgeCapabilities;
 import net.minecraftforge.fluids.FluidStack;
@@ -41,6 +44,30 @@ public final class WaterSources {
         // Copper cans retain their item identity when filled.
         return !id(stack).equals("tconstruct:copper_can") || stack.getCapability(ForgeCapabilities.FLUID_HANDLER_ITEM)
                 .map(handler -> handler.getFluidInTank(0).isEmpty()).orElse(false);
+    }
+
+    // Thirst registers teas and brews as water containers, including manual-only purulent teas.
+    private static boolean isFinishedDrink(String id) {
+        return DrinkCatalogue.entries().containsKey(id) || id.equals("farmersrespite:purulent_tea")
+                || id.equals("farmersrespite:long_purulent_tea") || id.equals("farmersrespite:strong_purulent_tea");
+    }
+
+    /** Kettles and kegs use the finished drink's registry ID for its fluid as well. */
+    public static boolean isBeverageFluid(FluidStack fluid) {
+        if (fluid.isEmpty() || isWater(fluid)) return false;
+        var id = ForgeRegistries.FLUIDS.getKey(fluid.getFluid());
+        return id != null && isFinishedDrink(id.toString());
+    }
+
+    public static boolean isNonWaterHydration(ItemStack stack) {
+        if (stack.isEmpty()) return false;
+        if (stack.is(Items.POTION)) return PotionUtils.getPotion(stack) != Potions.WATER;
+        String id = id(stack);
+        if (isFinishedDrink(id)) return true;
+        if (WaterPurity.isWaterFilledContainer(stack) || stack.is(Items.WATER_BUCKET)
+                || id.equals("aether:skyroot_water_bucket") || id.equals("thirst:terracotta_water_bowl")
+                || FLUID_ITEMS.contains(id)) return false;
+        return stack.isEdible() || ThirstHelper.itemRestoresThirst(stack);
     }
 
     public static boolean accepts(ItemStack stack) {
@@ -84,7 +111,7 @@ public final class WaterSources {
         remaining.shrink(1);
         ItemStack remainder = drink.remainder().isEmpty() ? ItemStack.EMPTY : item(drink.remainder());
         return new Debit(remaining, remainder,
-                new PlayerWaterReserve.Reserve(drink.hydration(), drink.quenching(), 0, 3, serving));
+                new PlayerWaterReserve.Reserve(drink.hydration(), drink.quenching(), 0, WaterPurity.MAX_PURITY, serving));
     }
 
     /** Compute a water debit on a private copy; caller installs remaining/returns remainder before crediting it. */

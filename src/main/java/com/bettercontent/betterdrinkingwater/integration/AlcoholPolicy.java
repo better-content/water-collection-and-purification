@@ -8,22 +8,22 @@ import com.bettercontent.bettersurvivalphysiology.metabolism.MetabolicMath;
 public final class AlcoholPolicy {
     private AlcoholPolicy() {}
 
-    public static double reduction(double alcohol, double carbs) {
-        return Math.min(.30, .30 * clamp(alcohol) * amplification(carbs));
+    public static double reduction(double alcohol, double sugar) {
+        return Math.min(.30, .30 * clamp(alcohol) * amplification(sugar));
     }
 
-    public static double impairment(double alcohol, double carbs) {
-        return Math.min(1, Math.max(0, (clamp(alcohol) - .30) / .70) * amplification(carbs));
+    public static double impairment(double alcohol, double sugar) {
+        return Math.min(1, Math.max(0, (clamp(alcohol) - .30) / .70) * amplification(sugar));
     }
 
-    public static double clearance(double alcohol, double carbs) {
+    public static double clearance(double alcohol, double sugar) {
         int ticks = Math.max(1, (int) Math.round(SalienceConfig.value(
                 SalienceConfig.ALCOHOL_CLEAR_MINUTES, 20.0) * 60.0 * 20.0));
-        return MetabolicMath.clamp01(alcohol - MetabolicMath.sugarDrain(carbs) / ticks);
+        return MetabolicMath.clamp01(alcohol - MetabolicMath.sugarDrain(sugar) / ticks);
     }
 
     public static boolean blackout(double alcohol) { return alcohol >= 1.0f; }
     public static boolean sober(double alcohol) { return alcohol <= .85f; }
-    private static double amplification(double carbs) { return 1 + clamp(carbs); }
+    private static double amplification(double sugar) { return 1 + clamp(sugar); }
     private static double clamp(double value) { return Math.max(0, Math.min(1, value)); }
 }

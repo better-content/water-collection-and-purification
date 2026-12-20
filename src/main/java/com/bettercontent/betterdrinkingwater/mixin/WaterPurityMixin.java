@@ -1,6 +1,7 @@
 package com.bettercontent.betterdrinkingwater.mixin;
 
 import com.bettercontent.betterdrinkingwater.WaterQuality;
+import com.bettercontent.betterdrinkingwater.WaterSources;
 import com.bettercontent.betterdrinkingwater.DirtyWaterEffects;
 import dev.ghen.thirst.content.purity.WaterPurity;
 import net.minecraft.world.entity.player.Player;
@@ -15,6 +16,16 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 /** Collapse native quality reads, writes, effects and presentation to two endpoints. */
 @Mixin(value = WaterPurity.class, remap = false)
 public abstract class WaterPurityMixin {
+    @Inject(method = "getPurity(Lnet/minecraft/world/item/ItemStack;)I", at = @At("HEAD"), cancellable = true)
+    private static void waterSurvival$beverageQuality(ItemStack stack, CallbackInfoReturnable<Integer> cir) {
+        if (WaterSources.isNonWaterHydration(stack)) cir.setReturnValue(WaterPurity.MAX_PURITY);
+    }
+
+    @Inject(method = "getPurity(Lnet/minecraftforge/fluids/FluidStack;)I", at = @At("HEAD"), cancellable = true)
+    private static void waterSurvival$beverageFluidQuality(FluidStack stack, CallbackInfoReturnable<Integer> cir) {
+        if (WaterSources.isBeverageFluid(stack)) cir.setReturnValue(WaterPurity.MAX_PURITY);
+    }
+
     @Inject(method = {
             "getPurity(Lnet/minecraft/world/item/ItemStack;)I",
             "getPurity(Lnet/minecraftforge/fluids/FluidStack;)I",
@@ -44,12 +55,14 @@ public abstract class WaterPurityMixin {
 
     @Inject(method = "addPurity(Lnet/minecraft/world/item/ItemStack;I)Lnet/minecraft/world/item/ItemStack;", at = @At("RETURN"))
     private static void waterSurvival$writeItem(ItemStack stack, int purity, CallbackInfoReturnable<ItemStack> cir) {
-        cir.getReturnValue().getOrCreateTag().putInt("Purity", WaterQuality.normalize(purity));
+        cir.getReturnValue().getOrCreateTag().putInt("Purity", WaterSources.isNonWaterHydration(stack)
+                ? WaterPurity.MAX_PURITY : WaterQuality.normalize(purity));
     }
 
     @Inject(method = "addPurity(Lnet/minecraftforge/fluids/FluidStack;I)Lnet/minecraftforge/fluids/FluidStack;", at = @At("RETURN"))
     private static void waterSurvival$writeFluid(FluidStack stack, int purity, CallbackInfoReturnable<FluidStack> cir) {
-        cir.getReturnValue().getOrCreateTag().putInt("Purity", WaterQuality.normalize(purity));
+        cir.getReturnValue().getOrCreateTag().putInt("Purity", WaterSources.isBeverageFluid(stack)
+                ? WaterPurity.MAX_PURITY : WaterQuality.normalize(purity));
     }
 
     // Native code skips effects entirely for untagged water. It is dirty too.

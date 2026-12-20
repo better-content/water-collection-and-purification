@@ -111,7 +111,7 @@ public final class WaterSurvivalGameTests {
             purity.set(3);
             spec.afterReload();
             var block = RainCollectorRegistry.RAIN_COLLECTOR.get();
-            level.setBlock(pos, block.defaultBlockState().setValue(RainCollectorBlock.LEVEL, 4), 3);
+            level.setBlock(pos, block.defaultBlockState().setValue(RainCollectorBlock.LEVEL, 3), 3);
             var hit = new net.minecraft.world.phys.BlockHitResult(net.minecraft.world.phys.Vec3.atCenterOf(pos),
                     net.minecraft.core.Direction.UP, pos, false);
             player.setGameMode(net.minecraft.world.level.GameType.SURVIVAL);
@@ -121,7 +121,7 @@ public final class WaterSurvivalGameTests {
             thirst.setQuenched(0);
             helper.assertTrue(block.use(level.getBlockState(pos), level, pos, player,
                     net.minecraft.world.InteractionHand.MAIN_HAND, hit).consumesAction(), "Empty hand must drink");
-            helper.assertTrue(thirst.getThirst() == 20 && level.getBlockState(pos).getValue(RainCollectorBlock.LEVEL) == 3,
+            helper.assertTrue(thirst.getThirst() == 20 && level.getBlockState(pos).getValue(RainCollectorBlock.LEVEL) == 2,
                     "Direct sip must hydrate and prepay exactly one portion");
             helper.assertTrue(PlayerWaterReserve.read(player) != null && PlayerWaterReserve.read(player).purity() == 3,
                     "Direct drink must use explicitly configured purity");
@@ -132,8 +132,32 @@ public final class WaterSurvivalGameTests {
             helper.assertTrue(bottle.is(Items.POTION) && bottle.getCount() == 1
                             && PotionUtils.getPotion(bottle) == Potions.WATER && WaterPurity.getPurity(bottle) == 3,
                     "One glass bottle must become one water bottle with configured purity");
-            helper.assertTrue(level.getBlockState(pos).getValue(RainCollectorBlock.LEVEL) == 2,
+            helper.assertTrue(level.getBlockState(pos).getValue(RainCollectorBlock.LEVEL) == 1,
                     "Bottling must debit exactly one additional portion");
+            helper.assertTrue(player.gameMode.destroyBlock(pos) && level.isEmptyBlock(pos),
+                    "Breaking a partial collector must not create water");
+
+            var full = block.defaultBlockState().setValue(RainCollectorBlock.LEVEL, 4);
+            level.setBlock(pos, full, 3);
+            PlayerWaterReserve.write(player, null);
+            thirst.setThirst(19);
+            player.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, ItemStack.EMPTY);
+            helper.assertTrue(block.use(full, level, pos, player, net.minecraft.world.InteractionHand.MAIN_HAND, hit).consumesAction()
+                            && thirst.getThirst() == 20 && level.getBlockState(pos) == full
+                            && PlayerWaterReserve.read(player).purity() == 3,
+                    "Drinking from a full collector must hydrate at configured purity without draining it");
+            var other = fakePlayer(helper, "collector-share");
+            other.setGameMode(net.minecraft.world.level.GameType.SURVIVAL);
+            for (int i = 0; i < 5; i++) {
+                other.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new ItemStack(Items.GLASS_BOTTLE));
+                block.use(level.getBlockState(pos), level, pos, other, net.minecraft.world.InteractionHand.MAIN_HAND, hit);
+                var filled = other.getMainHandItem();
+                helper.assertTrue(filled.is(Items.POTION) && PotionUtils.getPotion(filled) == Potions.WATER
+                                && WaterPurity.getPurity(filled) == 3 && level.getBlockState(pos) == full,
+                        "A second player must be able to bottle more than four portions without draining the collector");
+            }
+            helper.assertTrue(player.gameMode.destroyBlock(pos) && level.getBlockState(pos).is(Blocks.WATER)
+                            && level.getFluidState(pos).isSource(), "Breaking a full collector must leave a water source");
             level.setBlock(pos, block.defaultBlockState(), 3);
             player.setItemInHand(net.minecraft.world.InteractionHand.MAIN_HAND, new ItemStack(Items.GLASS_BOTTLE));
             helper.assertTrue(block.use(level.getBlockState(pos), level, pos, player,

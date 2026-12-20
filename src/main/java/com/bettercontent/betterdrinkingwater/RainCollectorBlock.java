@@ -18,6 +18,8 @@ import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.block.state.StateDefinition;
 import net.minecraft.world.level.block.state.properties.IntegerProperty;
+import net.minecraft.world.level.material.FluidState;
+import net.minecraft.world.level.material.Fluids;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
 import net.minecraft.world.phys.shapes.Shapes;
@@ -101,7 +103,17 @@ public final class RainCollectorBlock extends Block {
     }
 
     private static void consumeCharge(final Level level, final BlockPos pos, final BlockState state) {
-        level.setBlock(pos, state.setValue(LEVEL, state.getValue(LEVEL) - 1), Block.UPDATE_ALL);
+        if (state.getValue(LEVEL) < CAPACITY) {
+            level.setBlock(pos, state.setValue(LEVEL, state.getValue(LEVEL) - 1), Block.UPDATE_ALL);
+        }
+    }
+
+    @Override
+    public boolean onDestroyedByPlayer(BlockState state, Level level, BlockPos pos, Player player,
+                                       boolean willHarvest, FluidState fluid) {
+        // Forge replaces the broken block with the supplied fluid during normal player removal.
+        FluidState replacement = state.getValue(LEVEL) == CAPACITY ? Fluids.WATER.getSource(false) : fluid;
+        return super.onDestroyedByPlayer(state, level, pos, player, willHarvest, replacement);
     }
 
     @Override
