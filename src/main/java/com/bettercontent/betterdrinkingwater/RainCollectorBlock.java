@@ -103,7 +103,7 @@ public final class RainCollectorBlock extends Block {
     }
 
     private static void consumeCharge(final Level level, final BlockPos pos, final BlockState state) {
-        if (state.getValue(LEVEL) < CAPACITY) {
+        if (state.getValue(LEVEL) < CAPACITY || FiniteExtraction.enabled()) {
             level.setBlock(pos, state.setValue(LEVEL, state.getValue(LEVEL) - 1), Block.UPDATE_ALL);
         }
     }
