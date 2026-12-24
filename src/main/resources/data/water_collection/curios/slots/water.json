@@ -1,0 +1,8 @@
+{
+  "size": 1,
+  "order": 90,
+  "icon": "water_collection:slot/water_bottle_slot",
+  "validators": [
+    "water_collection:water_bottle"
+  ]
+}

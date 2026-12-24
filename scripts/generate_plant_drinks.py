@@ -6,7 +6,7 @@ import argparse, colorsys, hashlib, io, json, pathlib
 from PIL import Image
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 RES = ROOT / 'src/main/resources'
-NS = 'better_drinking_water:'
+NS = 'water_collection:'
 rows, coverage = [], []
 old = json.loads((RES/'drinks.json').read_text())
 profiles = {r['id']:r for r in old['drinks'] if not r['id'].startswith(NS)}
@@ -22,7 +22,7 @@ def add(name, ingredient=None, count=1, colour='aa7733', group='fruits', effects
     nutrition={group:.025} if group else {}
     if group=='fruits': nutrition['sugar']=.0125
     if name=='cane_juice': nutrition={'vegetables':.025,'sugar':.0125}
-    mods={s.split(':')[0] for s in [ingredient or 'minecraft:air',item]+[e['id'] for e in fx] if s.split(':')[0] not in ['minecraft','better_drinking_water']}
+    mods={s.split(':')[0] for s in [ingredient or 'minecraft:air',item]+[e['id'] for e in fx] if s.split(':')[0] not in ['minecraft','water_collection']}
     if action=='mana': mods.add('ars_nouveau')
     if action in ['orange','lemon']: mods.add('fruitsdelight')
     row=dict(name=name,item=item,ingredient=ingredient,count=count,colour=colour,food=food,nutrition=nutrition,
@@ -35,7 +35,7 @@ def add(name, ingredient=None, count=1, colour='aa7733', group='fruits', effects
 
 def fruit(plant,ingredient,count,colour,brew,fx=(),action='none',native=None,clone=None,agent=None):
     juice=add(plant+'_juice',ingredient,count,colour)
-    specialty=add(brew,colour=colour,effects=fx,action=action,base=juice,agent=agent or '#better_drinking_water:safe_starter_flowers',native=native,clone=clone,process='primary')
+    specialty=add(brew,colour=colour,effects=fx,action=action,base=juice,agent=agent or '#water_collection:safe_starter_flowers',native=native,clone=clone,process='primary')
     coverage.append(dict(plant=plant,ingredient=ingredient,portion=count,plain=NS+juice,brew=native or NS+specialty))
 
 fruit('apple','minecraft:apple',1,'ffb51b','apple_cider',native='farmersdelight:apple_cider')
@@ -111,7 +111,7 @@ for plant,ingredient,count,colour,brew,fx,action,native,process in [
     if plant in ['onion','garlic','ginger','kelp']:
         add(brew,ingredient,count,colour,group=None,effects=fx,action=action,process='infusion',food=0)
     else:
-        add(brew,colour=colour,group=group,effects=fx,action=action,base=plain,agent='#better_drinking_water:safe_starter_flowers',native=native,process='primary')
+        add(brew,colour=colour,group=group,effects=fx,action=action,base=plain,agent='#water_collection:safe_starter_flowers',native=native,process='primary')
     coverage.append(dict(plant=plant,ingredient=ingredient,portion=count,plain=NS+plain,brew=native or NS+brew))
 # Pumpkin seed milk is a distinct processed seed preparation, not raw pumpkin juice.
 add('pumpkin_seed_milk','minecraft:pumpkin_seeds',2,'e7d9b0',group='vegetables',process='milk')
@@ -162,7 +162,7 @@ out={}
 def emit(path,obj): out[path]=(json.dumps(obj,indent=2,ensure_ascii=False)+'\n').encode()
 def recipe(name,obj,mods=()):
     if mods: obj['conditions']=[dict(type='forge:mod_loaded',modid=m) for m in sorted(set(mods))]
-    emit(RES/'data/better_drinking_water/recipes/plant'/f'{name}.json',obj)
+    emit(RES/'data/water_collection/recipes/plant'/f'{name}.json',obj)
 def ing(s): return {'tag':s[1:]} if s.startswith('#') else {'item':s}
 for r in rows:
     name,item=r['name'],r['item']; fluid=NS+name; mods=r['mods']
@@ -183,9 +183,9 @@ for r in rows:
     recipe(name+'_empty',dict(type='create:emptying',ingredients=[ing(item)],results=[dict(item=vessel),dict(fluid=fluid,amount=250)]),mods+['create'])
     recipe(name+'_pour',dict(type='brewinandchewin:keg_pouring',fluid=fluid,amount=250,filling=True,strict=False,output=dict(item=item)),mods+['brewinandchewin'])
     recipe(name+'_kettle_pour',dict(type='farmersrespite:kettle_pouring',fluid=fluid,amount=250,container=ing(vessel),output=dict(item=item)),mods+['farmersrespite'])
-    if item.startswith(NS): emit(RES/'assets/better_drinking_water/models/item'/f'{name}.json',dict(parent='minecraft:item/generated',textures=dict(layer0=NS+'item/'+name)))
+    if item.startswith(NS): emit(RES/'assets/water_collection/models/item'/f'{name}.json',dict(parent='minecraft:item/generated',textures=dict(layer0=NS+'item/'+name)))
 emit(RES/'plant_drinks.json',dict(version=1,serving_mb=250,drinks=rows,coverage=coverage,retained=retained))
-emit(RES/'data/better_drinking_water/tags/items/safe_starter_flowers.json',dict(replace=False,values=['minecraft:'+s for s in ['dandelion','poppy','blue_orchid','allium','azure_bluet','red_tulip','orange_tulip','white_tulip','pink_tulip','oxeye_daisy','cornflower','sunflower','lilac','rose_bush','peony']]))
+emit(RES/'data/water_collection/tags/items/safe_starter_flowers.json',dict(replace=False,values=['minecraft:'+s for s in ['dandelion','poppy','blue_orchid','allium','azure_bluet','red_tulip','orange_tulip','white_tulip','pink_tulip','oxeye_daisy','cornflower','sunflower','lilac','rose_bush','peony']]))
 # Finite explicit category matrix. No discovery via item-name keywords at runtime.
 water = {'create:builders_tea'} | {'farmersrespite:'+prefix+name for prefix in ['', 'long_', 'strong_']
     for name in ['green_tea','yellow_tea','black_tea','rose_hip_tea','dandelion_tea','gamblers_tea','coffee']}
@@ -201,28 +201,28 @@ for item,p in profiles.items():
     p['hydration'],p['quenching']=[x*(volume//250) for x in quantities[category]]
     p['source'] = p['source'].split('; hydration basis:')[0] + '; hydration basis: '+category+' per 250 mB'
 emit(RES/'drinks.json',dict(version=1,drinks=sorted(profiles.values(),key=lambda r:r['id']),excluded=old['excluded']))
-lang=json.loads((RES/'assets/better_drinking_water/lang/en_us.json').read_text())
-lang={k:v for k,v in lang.items() if not k.startswith(('fluid_type.better_drinking_water.','fluid.better_drinking_water.'))
-      and (not k.startswith('item.better_drinking_water.') or k=='item.better_drinking_water.rain_collector')}
-lang.update({'tooltip.better_drinking_water.plant.hydration_plus':'250 mB · Hydration+ — nutrition without specialist effects.',
-             'tooltip.better_drinking_water.plant.buff':'250 mB · Buff',
-             'tooltip.better_drinking_water.action.poison':'removes Poison on completion',
-             'tooltip.better_drinking_water.action.nausea':'removes Nausea on completion',
-             'tooltip.better_drinking_water.action.orange':'cleanses Poison and Wither on completion',
-             'tooltip.better_drinking_water.action.lemon':'cleanses Mining Fatigue on completion',
-             'tooltip.better_drinking_water.action.blink':'random blink on completion',
-             'tooltip.better_drinking_water.action.mana':'restores 20 mana per serving',
-             'tooltip.better_drinking_water.action.heal2':'heals 2 HP per serving',
-             'tooltip.better_drinking_water.action.heal4':'heals 4 HP per serving',
-             'tooltip.better_drinking_water.action.cure_harmful_one':'cleanses one harmful, milk-curable effect on completion',
-             'tooltip.better_drinking_water.plant.unsafe':'250 mB · Unsafe — contains Poison.',
-             'tooltip.better_drinking_water.completion':'250 mB · Buff — special action releases only after finishing the serving.'})
+lang=json.loads((RES/'assets/water_collection/lang/en_us.json').read_text())
+lang={k:v for k,v in lang.items() if not k.startswith(('fluid_type.water_collection.','fluid.water_collection.'))
+      and (not k.startswith('item.water_collection.') or k=='item.water_collection.rain_collector')}
+lang.update({'tooltip.water_collection.plant.hydration_plus':'250 mB · Hydration+ — nutrition without specialist effects.',
+             'tooltip.water_collection.plant.buff':'250 mB · Buff',
+             'tooltip.water_collection.action.poison':'removes Poison on completion',
+             'tooltip.water_collection.action.nausea':'removes Nausea on completion',
+             'tooltip.water_collection.action.orange':'cleanses Poison and Wither on completion',
+             'tooltip.water_collection.action.lemon':'cleanses Mining Fatigue on completion',
+             'tooltip.water_collection.action.blink':'random blink on completion',
+             'tooltip.water_collection.action.mana':'restores 20 mana per serving',
+             'tooltip.water_collection.action.heal2':'heals 2 HP per serving',
+             'tooltip.water_collection.action.heal4':'heals 4 HP per serving',
+             'tooltip.water_collection.action.cure_harmful_one':'cleanses one harmful, milk-curable effect on completion',
+             'tooltip.water_collection.plant.unsafe':'250 mB · Unsafe — contains Poison.',
+             'tooltip.water_collection.completion':'250 mB · Buff — special action releases only after finishing the serving.'})
 for r in rows:
     label=r['name'].replace('_',' ').title()
-    if r['item'].startswith(NS): lang['item.better_drinking_water.'+r['name']]=label
-    lang['fluid_type.better_drinking_water.'+r['name']]=label
-    lang['fluid.better_drinking_water.'+r['name']]=label
-emit(RES/'assets/better_drinking_water/lang/en_us.json',lang)
+    if r['item'].startswith(NS): lang['item.water_collection.'+r['name']]=label
+    lang['fluid_type.water_collection.'+r['name']]=label
+    lang['fluid.water_collection.'+r['name']]=label
+emit(RES/'assets/water_collection/lang/en_us.json',lang)
 # Donor bytes are authored under assets-source, with MIT notice and pinned original hash.
 donor=ROOT/'assets-source/apple_cider.png'
 if donor.exists():
@@ -249,7 +249,7 @@ if donor.exists():
                 red,green,blue=(round(c*255) for c in colorsys.hsv_to_rgb(hue,min(1,sat*1.1),v))
             pixels.append((red,green,blue,alpha))
         retint=image.copy(); retint.putdata(pixels); buf=io.BytesIO();retint.save(buf,format='PNG')
-        out[RES/'assets/better_drinking_water/textures/item'/f'{r["name"]}.png']=buf.getvalue()
+        out[RES/'assets/water_collection/textures/item'/f'{r["name"]}.png']=buf.getvalue()
 parser=argparse.ArgumentParser();parser.add_argument('--check',action='store_true');args=parser.parse_args()
 wrong=[]
 for path,data in out.items():
@@ -257,7 +257,7 @@ for path,data in out.items():
         if not path.exists() or path.read_bytes()!=data: wrong.append(str(path.relative_to(ROOT)))
     else:
         path.parent.mkdir(parents=True,exist_ok=True);path.write_bytes(data)
-for directory in [RES/'data/better_drinking_water/recipes/plant', RES/'assets/better_drinking_water/models/item', RES/'assets/better_drinking_water/textures/item']:
+for directory in [RES/'data/water_collection/recipes/plant', RES/'assets/water_collection/models/item', RES/'assets/water_collection/textures/item']:
     for path in directory.glob('*'):
         if path.name.startswith('rain_collector'): continue
         if path.is_file() and path not in out: wrong.append(str(path.relative_to(ROOT)))

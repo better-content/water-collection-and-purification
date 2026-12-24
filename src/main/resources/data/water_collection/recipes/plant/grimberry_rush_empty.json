@@ -1,0 +1,27 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "water_collection:grimberry_rush"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "fluid": "water_collection:grimberry_rush",
+      "amount": 250
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "the_deep_void"
+    }
+  ]
+}

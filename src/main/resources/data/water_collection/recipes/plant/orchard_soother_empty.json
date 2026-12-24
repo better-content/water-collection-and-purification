@@ -1,0 +1,27 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "water_collection:orchard_soother"
+    }
+  ],
+  "results": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "fluid": "water_collection:orchard_soother",
+      "amount": 250
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "fruitsdelight"
+    }
+  ]
+}

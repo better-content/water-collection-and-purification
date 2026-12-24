@@ -3,8 +3,8 @@
 def providerDirectory = providers.environmentVariable('BC_CUSTOM_MOD_JAR_DIR').orNull
 if (providerDirectory != null && providerDirectory.isBlank()) throw new GradleException('Blank BC_CUSTOM_MOD_JAR_DIR')
 def inputs = [
-    [property: 'compatFixesRuntimeJar', artifact: 'better-compat-fixes', version: '0.1.9'],
-    [property: 'gameplayNoticesRuntimeJar', artifact: 'better-gameplay-notices', version: '1.0.0']
+    [property: 'compatFixesRuntimeJar', artifact: 'cross-mod-fixes-and-tweaks', version: '0.1.9'],
+    [property: 'gameplayNoticesRuntimeJar', artifact: 'hud-notification-library', version: '1.0.0']
 ].collect { spec ->
     def override = providers.gradleProperty(spec.property).orNull
     if (override != null && override.isBlank()) throw new GradleException("Blank ${spec.property}")
@@ -24,7 +24,7 @@ def inputs = [
         java.nio.file.Files.write(snapshot.toPath(), bytes, java.nio.file.StandardOpenOption.CREATE_NEW)
     }
     logger.lifecycle("Bound SOURCE fixture provider ${spec.artifact} sha256=${sha}; immutable=${snapshot}")
-    [directory: directory, coordinate: "bettercontent.native.compat.local:${spec.artifact}:${sha}"]
+    [directory: directory, coordinate: "goodcontent.native.compat.local:${spec.artifact}:${sha}"]
 }
 repositories {
     // These SHA-addressed coordinates exist only in the local fixture snapshots.

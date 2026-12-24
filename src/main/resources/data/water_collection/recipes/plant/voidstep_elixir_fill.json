@@ -1,0 +1,23 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "fluid": "water_collection:voidstep_elixir",
+      "amount": 250
+    }
+  ],
+  "results": [
+    {
+      "item": "water_collection:voidstep_elixir"
+    }
+  ],
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "create"
+    }
+  ]
+}

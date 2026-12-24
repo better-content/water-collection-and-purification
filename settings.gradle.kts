@@ -18,4 +18,4 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "better-drinking-water"
+rootProject.name = "thirst-was-taken-water-collection-and-purification"

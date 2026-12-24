@@ -1,4 +1,4 @@
-import com.bettercontent.betterdrinkingwater.fixture.ThirstRecursionFixIdentity;
+import com.goodcontent.watercollection.fixture.ThirstRecursionFixIdentity;
 import java.util.List;
 
 /** Portable identity controls only; never represents installed/applied native Mixins. */

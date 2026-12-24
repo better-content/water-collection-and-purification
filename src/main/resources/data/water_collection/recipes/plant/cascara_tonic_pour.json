@@ -1,0 +1,20 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": "water_collection:cascara_tonic",
+  "amount": 250,
+  "filling": true,
+  "strict": false,
+  "output": {
+    "item": "water_collection:cascara_tonic"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "farmersrespite"
+    }
+  ]
+}

@@ -4,7 +4,7 @@
   "drinks": [
     {
       "name": "apple_juice",
-      "item": "better_drinking_water:apple_juice",
+      "item": "water_collection:apple_juice",
       "ingredient": "minecraft:apple",
       "count": 1,
       "colour": "ffb51b",
@@ -37,14 +37,14 @@
       ],
       "process": "primary",
       "base": "apple_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "pear_juice",
-      "item": "better_drinking_water:pear_juice",
+      "item": "water_collection:pear_juice",
       "ingredient": "fruitsdelight:pear",
       "count": 1,
       "colour": "b9f52b",
@@ -65,7 +65,7 @@
     },
     {
       "name": "orchard_soother",
-      "item": "better_drinking_water:orchard_soother",
+      "item": "water_collection:orchard_soother",
       "ingredient": null,
       "count": 1,
       "colour": "b9f52b",
@@ -79,14 +79,14 @@
       ],
       "process": "primary",
       "base": "pear_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": "fruitsdelight:pear_juice",
       "role": "buff"
     },
     {
       "name": "orange_juice",
-      "item": "better_drinking_water:orange_juice",
+      "item": "water_collection:orange_juice",
       "ingredient": "fruitsdelight:orange",
       "count": 1,
       "colour": "ff7c08",
@@ -107,7 +107,7 @@
     },
     {
       "name": "suncrest_tonic",
-      "item": "better_drinking_water:suncrest_tonic",
+      "item": "water_collection:suncrest_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "ff7c08",
@@ -121,14 +121,14 @@
       ],
       "process": "primary",
       "base": "orange_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "kiwi_juice",
-      "item": "better_drinking_water:kiwi_juice",
+      "item": "water_collection:kiwi_juice",
       "ingredient": "fruitsdelight:kiwi",
       "count": 1,
       "colour": "31df37",
@@ -149,7 +149,7 @@
     },
     {
       "name": "greenbound_fizz",
-      "item": "better_drinking_water:greenbound_fizz",
+      "item": "water_collection:greenbound_fizz",
       "ingredient": null,
       "count": 1,
       "colour": "31df37",
@@ -163,14 +163,14 @@
       ],
       "process": "primary",
       "base": "kiwi_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "mango_juice",
-      "item": "better_drinking_water:mango_juice",
+      "item": "water_collection:mango_juice",
       "ingredient": "fruitsdelight:mango",
       "count": 1,
       "colour": "ee9b08",
@@ -205,14 +205,14 @@
       ],
       "process": "primary",
       "base": "mango_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "lychee_juice",
-      "item": "better_drinking_water:lychee_juice",
+      "item": "water_collection:lychee_juice",
       "ingredient": "fruitsdelight:lychee",
       "count": 2,
       "colour": "ffc5bd",
@@ -247,14 +247,14 @@
       ],
       "process": "primary",
       "base": "lychee_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "peach_juice",
-      "item": "better_drinking_water:peach_juice",
+      "item": "water_collection:peach_juice",
       "ingredient": "fruitsdelight:peach",
       "count": 1,
       "colour": "ff706c",
@@ -289,14 +289,14 @@
       ],
       "process": "primary",
       "base": "peach_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "mangosteen_juice",
-      "item": "better_drinking_water:mangosteen_juice",
+      "item": "water_collection:mangosteen_juice",
       "ingredient": "fruitsdelight:mangosteen",
       "count": 1,
       "colour": "a94ce4",
@@ -331,14 +331,14 @@
       ],
       "process": "primary",
       "base": "mangosteen_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "hawberry_juice",
-      "item": "better_drinking_water:hawberry_juice",
+      "item": "water_collection:hawberry_juice",
       "ingredient": "fruitsdelight:hawberry",
       "count": 2,
       "colour": "db1833",
@@ -373,14 +373,14 @@
       ],
       "process": "primary",
       "base": "hawberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "bayberry_juice",
-      "item": "better_drinking_water:bayberry_juice",
+      "item": "water_collection:bayberry_juice",
       "ingredient": "fruitsdelight:bayberry",
       "count": 2,
       "colour": "8f153d",
@@ -401,7 +401,7 @@
     },
     {
       "name": "duskberry_cordial",
-      "item": "better_drinking_water:duskberry_cordial",
+      "item": "water_collection:duskberry_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "8f153d",
@@ -415,14 +415,14 @@
       ],
       "process": "primary",
       "base": "bayberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "fig_juice",
-      "item": "better_drinking_water:fig_juice",
+      "item": "water_collection:fig_juice",
       "ingredient": "fruitsdelight:fig",
       "count": 1,
       "colour": "bf548e",
@@ -443,7 +443,7 @@
     },
     {
       "name": "featherfall_nectar",
-      "item": "better_drinking_water:featherfall_nectar",
+      "item": "water_collection:featherfall_nectar",
       "ingredient": null,
       "count": 1,
       "colour": "bf548e",
@@ -457,14 +457,14 @@
       ],
       "process": "primary",
       "base": "fig_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "persimmon_juice",
-      "item": "better_drinking_water:persimmon_juice",
+      "item": "water_collection:persimmon_juice",
       "ingredient": "fruitsdelight:persimmon",
       "count": 1,
       "colour": "d76818",
@@ -485,7 +485,7 @@
     },
     {
       "name": "embergold_tonic",
-      "item": "better_drinking_water:embergold_tonic",
+      "item": "water_collection:embergold_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "d76818",
@@ -499,14 +499,14 @@
       ],
       "process": "primary",
       "base": "persimmon_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "durian_juice",
-      "item": "better_drinking_water:durian_juice",
+      "item": "water_collection:durian_juice",
       "ingredient": "fruitsdelight:durian_flesh",
       "count": 1,
       "colour": "c3dc19",
@@ -527,7 +527,7 @@
     },
     {
       "name": "thornhide_brew",
-      "item": "better_drinking_water:thornhide_brew",
+      "item": "water_collection:thornhide_brew",
       "ingredient": null,
       "count": 1,
       "colour": "c3dc19",
@@ -541,14 +541,14 @@
       ],
       "process": "primary",
       "base": "durian_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "blueberry_juice",
-      "item": "better_drinking_water:blueberry_juice",
+      "item": "water_collection:blueberry_juice",
       "ingredient": "fruitsdelight:blueberry",
       "count": 2,
       "colour": "4934c9",
@@ -569,7 +569,7 @@
     },
     {
       "name": "bluehour_cordial",
-      "item": "better_drinking_water:bluehour_cordial",
+      "item": "water_collection:bluehour_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "4934c9",
@@ -583,14 +583,14 @@
       ],
       "process": "primary",
       "base": "blueberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "cranberry_juice",
-      "item": "better_drinking_water:cranberry_juice",
+      "item": "water_collection:cranberry_juice",
       "ingredient": "fruitsdelight:cranberry",
       "count": 2,
       "colour": "ed194b",
@@ -611,7 +611,7 @@
     },
     {
       "name": "bogclear_tonic",
-      "item": "better_drinking_water:bogclear_tonic",
+      "item": "water_collection:bogclear_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "ed194b",
@@ -625,14 +625,14 @@
       ],
       "process": "primary",
       "base": "cranberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "sweet_berry_juice",
-      "item": "better_drinking_water:sweet_berry_juice",
+      "item": "water_collection:sweet_berry_juice",
       "ingredient": "minecraft:sweet_berries",
       "count": 2,
       "colour": "db2972",
@@ -651,7 +651,7 @@
     },
     {
       "name": "bramblefoot_fizz",
-      "item": "better_drinking_water:bramblefoot_fizz",
+      "item": "water_collection:bramblefoot_fizz",
       "ingredient": null,
       "count": 1,
       "colour": "db2972",
@@ -663,14 +663,14 @@
       "mods": [],
       "process": "primary",
       "base": "sweet_berry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "glow_berry_juice",
-      "item": "better_drinking_water:glow_berry_juice",
+      "item": "water_collection:glow_berry_juice",
       "ingredient": "minecraft:glow_berries",
       "count": 2,
       "colour": "ffcf2e",
@@ -703,14 +703,14 @@
       ],
       "process": "primary",
       "base": "glow_berry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "mulberry_juice",
-      "item": "better_drinking_water:mulberry_juice",
+      "item": "water_collection:mulberry_juice",
       "ingredient": "upgrade_aquatic:mulberry",
       "count": 2,
       "colour": "4d125d",
@@ -731,7 +731,7 @@
     },
     {
       "name": "blackbough_cordial",
-      "item": "better_drinking_water:blackbough_cordial",
+      "item": "water_collection:blackbough_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "4d125d",
@@ -745,14 +745,14 @@
       ],
       "process": "primary",
       "base": "mulberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "sourceberry_juice",
-      "item": "better_drinking_water:sourceberry_juice",
+      "item": "water_collection:sourceberry_juice",
       "ingredient": "ars_nouveau:sourceberry_bush",
       "count": 2,
       "colour": "bc28fb",
@@ -773,7 +773,7 @@
     },
     {
       "name": "spellbloom_tonic",
-      "item": "better_drinking_water:spellbloom_tonic",
+      "item": "water_collection:spellbloom_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "bc28fb",
@@ -787,14 +787,14 @@
       ],
       "process": "primary",
       "base": "sourceberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "skyberry_juice",
-      "item": "better_drinking_water:skyberry_juice",
+      "item": "water_collection:skyberry_juice",
       "ingredient": "aether:blue_berry",
       "count": 2,
       "colour": "189cff",
@@ -815,7 +815,7 @@
     },
     {
       "name": "cloudbreak_cordial",
-      "item": "better_drinking_water:cloudbreak_cordial",
+      "item": "water_collection:cloudbreak_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "189cff",
@@ -829,14 +829,14 @@
       ],
       "process": "primary",
       "base": "skyberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "grimberry_juice",
-      "item": "better_drinking_water:grimberry_juice",
+      "item": "water_collection:grimberry_juice",
       "ingredient": "the_deep_void:grimberry",
       "count": 2,
       "colour": "147d79",
@@ -857,7 +857,7 @@
     },
     {
       "name": "grimberry_rush",
-      "item": "better_drinking_water:grimberry_rush",
+      "item": "water_collection:grimberry_rush",
       "ingredient": null,
       "count": 1,
       "colour": "147d79",
@@ -878,7 +878,7 @@
     },
     {
       "name": "lemon_juice",
-      "item": "better_drinking_water:lemon_juice",
+      "item": "water_collection:lemon_juice",
       "ingredient": "fruitsdelight:lemon",
       "count": 1,
       "colour": "f5f318",
@@ -899,7 +899,7 @@
     },
     {
       "name": "bittergold_tonic",
-      "item": "better_drinking_water:bittergold_tonic",
+      "item": "water_collection:bittergold_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "f5f318",
@@ -913,14 +913,14 @@
       ],
       "process": "primary",
       "base": "lemon_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "pineapple_juice",
-      "item": "better_drinking_water:pineapple_juice",
+      "item": "water_collection:pineapple_juice",
       "ingredient": "fruitsdelight:pineapple_slice",
       "count": 2,
       "colour": "ffc922",
@@ -941,7 +941,7 @@
     },
     {
       "name": "goldrush_fizz",
-      "item": "better_drinking_water:goldrush_fizz",
+      "item": "water_collection:goldrush_fizz",
       "ingredient": null,
       "count": 1,
       "colour": "ffc922",
@@ -955,14 +955,14 @@
       ],
       "process": "primary",
       "base": "pineapple_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "melon_juice",
-      "item": "better_drinking_water:melon_juice",
+      "item": "water_collection:melon_juice",
       "ingredient": "minecraft:melon_slice",
       "count": 2,
       "colour": "ff5187",
@@ -981,7 +981,7 @@
     },
     {
       "name": "summerheart_cordial",
-      "item": "better_drinking_water:summerheart_cordial",
+      "item": "water_collection:summerheart_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "ff5187",
@@ -993,14 +993,14 @@
       "mods": [],
       "process": "primary",
       "base": "melon_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": "farmersdelight:melon_juice",
       "role": "buff"
     },
     {
       "name": "hamimelon_juice",
-      "item": "better_drinking_water:hamimelon_juice",
+      "item": "water_collection:hamimelon_juice",
       "ingredient": "fruitsdelight:hamimelon_slice",
       "count": 2,
       "colour": "ff9b4d",
@@ -1021,7 +1021,7 @@
     },
     {
       "name": "dawnheart_cordial",
-      "item": "better_drinking_water:dawnheart_cordial",
+      "item": "water_collection:dawnheart_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "ff9b4d",
@@ -1035,14 +1035,14 @@
       ],
       "process": "primary",
       "base": "hamimelon_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "chorus_juice",
-      "item": "better_drinking_water:chorus_juice",
+      "item": "water_collection:chorus_juice",
       "ingredient": "minecraft:chorus_fruit",
       "count": 1,
       "colour": "e663fa",
@@ -1061,7 +1061,7 @@
     },
     {
       "name": "voidstep_elixir",
-      "item": "better_drinking_water:voidstep_elixir",
+      "item": "water_collection:voidstep_elixir",
       "ingredient": null,
       "count": 1,
       "colour": "e663fa",
@@ -1080,7 +1080,7 @@
     },
     {
       "name": "enchanted_skyberry_juice",
-      "item": "better_drinking_water:enchanted_skyberry_juice",
+      "item": "water_collection:enchanted_skyberry_juice",
       "ingredient": "aether:enchanted_berry",
       "count": 2,
       "colour": "75e3ff",
@@ -1101,7 +1101,7 @@
     },
     {
       "name": "enchanted_cloudbreak",
-      "item": "better_drinking_water:enchanted_cloudbreak",
+      "item": "water_collection:enchanted_cloudbreak",
       "ingredient": null,
       "count": 1,
       "colour": "75e3ff",
@@ -1115,14 +1115,14 @@
       ],
       "process": "primary",
       "base": "enchanted_skyberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "torchberry_juice",
-      "item": "better_drinking_water:torchberry_juice",
+      "item": "water_collection:torchberry_juice",
       "ingredient": "twilightforest:torchberries",
       "count": 2,
       "colour": "ff8d26",
@@ -1143,7 +1143,7 @@
     },
     {
       "name": "torchlight_tonic",
-      "item": "better_drinking_water:torchlight_tonic",
+      "item": "water_collection:torchlight_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "ff8d26",
@@ -1157,14 +1157,14 @@
       ],
       "process": "primary",
       "base": "torchberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "belladonna_juice",
-      "item": "better_drinking_water:belladonna_juice",
+      "item": "water_collection:belladonna_juice",
       "ingredient": "hexerei:belladonna_berries",
       "count": 2,
       "colour": "552366",
@@ -1185,7 +1185,7 @@
     },
     {
       "name": "nightshade_veil",
-      "item": "better_drinking_water:nightshade_veil",
+      "item": "water_collection:nightshade_veil",
       "ingredient": null,
       "count": 1,
       "colour": "552366",
@@ -1206,7 +1206,7 @@
     },
     {
       "name": "coffee_cherry_juice",
-      "item": "better_drinking_water:coffee_cherry_juice",
+      "item": "water_collection:coffee_cherry_juice",
       "ingredient": "farmersrespite:coffee_berries",
       "count": 2,
       "colour": "bc2936",
@@ -1227,7 +1227,7 @@
     },
     {
       "name": "cascara_tonic",
-      "item": "better_drinking_water:cascara_tonic",
+      "item": "water_collection:cascara_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "bc2936",
@@ -1241,14 +1241,14 @@
       ],
       "process": "primary",
       "base": "coffee_cherry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "rose_hip_juice",
-      "item": "better_drinking_water:rose_hip_juice",
+      "item": "water_collection:rose_hip_juice",
       "ingredient": "farmersrespite:rose_hips",
       "count": 2,
       "colour": "e24731",
@@ -1283,14 +1283,14 @@
       ],
       "process": "primary",
       "base": "rose_hip_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "white_apple_juice",
-      "item": "better_drinking_water:white_apple_juice",
+      "item": "water_collection:white_apple_juice",
       "ingredient": "aether:white_apple",
       "count": 1,
       "colour": "eeefce",
@@ -1311,7 +1311,7 @@
     },
     {
       "name": "cloudwhite_remedy",
-      "item": "better_drinking_water:cloudwhite_remedy",
+      "item": "water_collection:cloudwhite_remedy",
       "ingredient": null,
       "count": 1,
       "colour": "eeefce",
@@ -1325,14 +1325,14 @@
       ],
       "process": "primary",
       "base": "white_apple_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "firethorn_juice",
-      "item": "better_drinking_water:firethorn_juice",
+      "item": "water_collection:firethorn_juice",
       "ingredient": "goety:firethorn_berries",
       "count": 2,
       "colour": "ec6325",
@@ -1353,7 +1353,7 @@
     },
     {
       "name": "firethorn_guard",
-      "item": "better_drinking_water:firethorn_guard",
+      "item": "water_collection:firethorn_guard",
       "ingredient": null,
       "count": 1,
       "colour": "ec6325",
@@ -1367,14 +1367,14 @@
       ],
       "process": "primary",
       "base": "firethorn_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "coconut_juice",
-      "item": "better_drinking_water:coconut_juice",
+      "item": "water_collection:coconut_juice",
       "ingredient": "natures_spirit:coconut_half",
       "count": 2,
       "colour": "e7dfc7",
@@ -1395,7 +1395,7 @@
     },
     {
       "name": "palmshelter_cordial",
-      "item": "better_drinking_water:palmshelter_cordial",
+      "item": "water_collection:palmshelter_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "e7dfc7",
@@ -1409,14 +1409,14 @@
       ],
       "process": "primary",
       "base": "coconut_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "olive_juice",
-      "item": "better_drinking_water:olive_juice",
+      "item": "water_collection:olive_juice",
       "ingredient": "natures_spirit:olives",
       "count": 2,
       "colour": "778331",
@@ -1436,7 +1436,7 @@
     },
     {
       "name": "groveguard_tonic",
-      "item": "better_drinking_water:groveguard_tonic",
+      "item": "water_collection:groveguard_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "778331",
@@ -1449,14 +1449,14 @@
       ],
       "process": "primary",
       "base": "olive_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "coconut_milk",
-      "item": "better_drinking_water:coconut_milk",
+      "item": "water_collection:coconut_milk",
       "ingredient": "natures_spirit:coconut_half",
       "count": 2,
       "colour": "eee8d7",
@@ -1476,7 +1476,7 @@
     },
     {
       "name": "salmonberry_juice",
-      "item": "better_drinking_water:salmonberry_juice",
+      "item": "water_collection:salmonberry_juice",
       "ingredient": "regions_unexplored:salmonberry",
       "count": 2,
       "colour": "e88046",
@@ -1497,7 +1497,7 @@
     },
     {
       "name": "salmonberry_cordial",
-      "item": "better_drinking_water:salmonberry_cordial",
+      "item": "water_collection:salmonberry_cordial",
       "ingredient": null,
       "count": 1,
       "colour": "e88046",
@@ -1511,14 +1511,14 @@
       ],
       "process": "primary",
       "base": "salmonberry_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "duskmelon_juice",
-      "item": "better_drinking_water:duskmelon_juice",
+      "item": "water_collection:duskmelon_juice",
       "ingredient": "regions_unexplored:duskmelon_slice",
       "count": 2,
       "colour": "9048a1",
@@ -1539,7 +1539,7 @@
     },
     {
       "name": "duskmelon_tonic",
-      "item": "better_drinking_water:duskmelon_tonic",
+      "item": "water_collection:duskmelon_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "9048a1",
@@ -1553,14 +1553,14 @@
       ],
       "process": "primary",
       "base": "duskmelon_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "earlight_juice",
-      "item": "better_drinking_water:earlight_juice",
+      "item": "water_collection:earlight_juice",
       "ingredient": "regions_unexplored:hanging_earlight_fruit",
       "count": 1,
       "colour": "71dacb",
@@ -1581,7 +1581,7 @@
     },
     {
       "name": "earlight_kvass",
-      "item": "better_drinking_water:earlight_kvass",
+      "item": "water_collection:earlight_kvass",
       "ingredient": null,
       "count": 1,
       "colour": "71dacb",
@@ -1596,14 +1596,14 @@
       ],
       "process": "primary",
       "base": "earlight_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "carrot_juice",
-      "item": "better_drinking_water:carrot_juice",
+      "item": "water_collection:carrot_juice",
       "ingredient": "minecraft:carrot",
       "count": 1,
       "colour": "f98a16",
@@ -1621,7 +1621,7 @@
     },
     {
       "name": "goldeneye_tonic",
-      "item": "better_drinking_water:goldeneye_tonic",
+      "item": "water_collection:goldeneye_tonic",
       "ingredient": null,
       "count": 1,
       "colour": "f98a16",
@@ -1632,14 +1632,14 @@
       "mods": [],
       "process": "primary",
       "base": "carrot_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "desert_turnip_juice",
-      "item": "better_drinking_water:desert_turnip_juice",
+      "item": "water_collection:desert_turnip_juice",
       "ingredient": "natures_spirit:desert_turnip",
       "count": 1,
       "colour": "e4cbb3",
@@ -1659,7 +1659,7 @@
     },
     {
       "name": "duneward_kvass",
-      "item": "better_drinking_water:duneward_kvass",
+      "item": "water_collection:duneward_kvass",
       "ingredient": null,
       "count": 1,
       "colour": "e4cbb3",
@@ -1673,14 +1673,14 @@
       ],
       "process": "primary",
       "base": "desert_turnip_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "corn_milk",
-      "item": "better_drinking_water:corn_milk",
+      "item": "water_collection:corn_milk",
       "ingredient": "fallout_wastelands_:corn",
       "count": 1,
       "colour": "e8c54d",
@@ -1700,7 +1700,7 @@
     },
     {
       "name": "sungrain_kvass",
-      "item": "better_drinking_water:sungrain_kvass",
+      "item": "water_collection:sungrain_kvass",
       "ingredient": null,
       "count": 1,
       "colour": "e8c54d",
@@ -1713,14 +1713,14 @@
       ],
       "process": "primary",
       "base": "corn_milk",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "beetroot_juice",
-      "item": "better_drinking_water:beetroot_juice",
+      "item": "water_collection:beetroot_juice",
       "ingredient": "minecraft:beetroot",
       "count": 1,
       "colour": "b3275a",
@@ -1751,14 +1751,14 @@
       ],
       "process": "primary",
       "base": "beetroot_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "tomato_juice",
-      "item": "better_drinking_water:tomato_juice",
+      "item": "water_collection:tomato_juice",
       "ingredient": "farmersdelight:tomato",
       "count": 1,
       "colour": "ef3b2e",
@@ -1792,14 +1792,14 @@
       ],
       "process": "primary",
       "base": "tomato_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "cabbage_juice",
-      "item": "better_drinking_water:cabbage_juice",
+      "item": "water_collection:cabbage_juice",
       "ingredient": "farmersdelight:cabbage_leaf",
       "count": 2,
       "colour": "73bc51",
@@ -1819,7 +1819,7 @@
     },
     {
       "name": "greenward_kvass",
-      "item": "better_drinking_water:greenward_kvass",
+      "item": "water_collection:greenward_kvass",
       "ingredient": null,
       "count": 1,
       "colour": "73bc51",
@@ -1832,14 +1832,14 @@
       ],
       "process": "primary",
       "base": "cabbage_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "onion_juice",
-      "item": "better_drinking_water:onion_juice",
+      "item": "water_collection:onion_juice",
       "ingredient": "farmersdelight:onion",
       "count": 1,
       "colour": "dfd4a2",
@@ -1859,7 +1859,7 @@
     },
     {
       "name": "hearthroot_infusion",
-      "item": "better_drinking_water:hearthroot_infusion",
+      "item": "water_collection:hearthroot_infusion",
       "ingredient": "farmersdelight:onion",
       "count": 1,
       "colour": "dfd4a2",
@@ -1877,7 +1877,7 @@
     },
     {
       "name": "garlic_juice",
-      "item": "better_drinking_water:garlic_juice",
+      "item": "water_collection:garlic_juice",
       "ingredient": "ubesdelight:garlic",
       "count": 1,
       "colour": "e9e4cd",
@@ -1897,7 +1897,7 @@
     },
     {
       "name": "whiteclove_tonic",
-      "item": "better_drinking_water:whiteclove_tonic",
+      "item": "water_collection:whiteclove_tonic",
       "ingredient": "ubesdelight:garlic",
       "count": 1,
       "colour": "e9e4cd",
@@ -1915,7 +1915,7 @@
     },
     {
       "name": "potato_juice",
-      "item": "better_drinking_water:potato_juice",
+      "item": "water_collection:potato_juice",
       "ingredient": "minecraft:potato",
       "count": 1,
       "colour": "c6ae75",
@@ -1933,7 +1933,7 @@
     },
     {
       "name": "wheat_milk",
-      "item": "better_drinking_water:wheat_milk",
+      "item": "water_collection:wheat_milk",
       "ingredient": "minecraft:wheat",
       "count": 1,
       "colour": "e9cf9e",
@@ -1964,14 +1964,14 @@
       ],
       "process": "primary",
       "base": "wheat_milk",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "rice_milk",
-      "item": "better_drinking_water:rice_milk",
+      "item": "water_collection:rice_milk",
       "ingredient": "farmersdelight:rice",
       "count": 1,
       "colour": "ece8db",
@@ -2005,14 +2005,14 @@
       ],
       "process": "primary",
       "base": "rice_milk",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "pumpkin_juice",
-      "item": "better_drinking_water:pumpkin_juice",
+      "item": "water_collection:pumpkin_juice",
       "ingredient": "farmersdelight:pumpkin_slice",
       "count": 2,
       "colour": "f6a51c",
@@ -2032,7 +2032,7 @@
     },
     {
       "name": "harvestgold_brew",
-      "item": "better_drinking_water:harvestgold_brew",
+      "item": "water_collection:harvestgold_brew",
       "ingredient": null,
       "count": 1,
       "colour": "f6a51c",
@@ -2045,14 +2045,14 @@
       ],
       "process": "primary",
       "base": "pumpkin_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "cane_juice",
-      "item": "better_drinking_water:cane_juice",
+      "item": "water_collection:cane_juice",
       "ingredient": "minecraft:sugar_cane",
       "count": 1,
       "colour": "8fc943",
@@ -2071,7 +2071,7 @@
     },
     {
       "name": "canefire_brew",
-      "item": "better_drinking_water:canefire_brew",
+      "item": "water_collection:canefire_brew",
       "ingredient": null,
       "count": 1,
       "colour": "8fc943",
@@ -2082,14 +2082,14 @@
       "mods": [],
       "process": "primary",
       "base": "cane_juice",
-      "agent": "#better_drinking_water:safe_starter_flowers",
+      "agent": "#water_collection:safe_starter_flowers",
       "unsafe": false,
       "native_profile": null,
       "role": "buff"
     },
     {
       "name": "kelp_juice",
-      "item": "better_drinking_water:kelp_juice",
+      "item": "water_collection:kelp_juice",
       "ingredient": "minecraft:kelp",
       "count": 2,
       "colour": "376e30",
@@ -2107,7 +2107,7 @@
     },
     {
       "name": "tideward_infusion",
-      "item": "better_drinking_water:tideward_infusion",
+      "item": "water_collection:tideward_infusion",
       "ingredient": "minecraft:kelp",
       "count": 2,
       "colour": "376e30",
@@ -2123,7 +2123,7 @@
     },
     {
       "name": "ginger_juice",
-      "item": "better_drinking_water:ginger_juice",
+      "item": "water_collection:ginger_juice",
       "ingredient": "ubesdelight:ginger",
       "count": 1,
       "colour": "d7a45b",
@@ -2143,7 +2143,7 @@
     },
     {
       "name": "hearthfire_ginger_tea",
-      "item": "better_drinking_water:hearthfire_ginger_tea",
+      "item": "water_collection:hearthfire_ginger_tea",
       "ingredient": "ubesdelight:ginger",
       "count": 1,
       "colour": "d7a45b",
@@ -2161,7 +2161,7 @@
     },
     {
       "name": "ube_milk",
-      "item": "better_drinking_water:ube_milk",
+      "item": "water_collection:ube_milk",
       "ingredient": "ubesdelight:ube",
       "count": 1,
       "colour": "9c67bb",
@@ -2181,7 +2181,7 @@
     },
     {
       "name": "pumpkin_seed_milk",
-      "item": "better_drinking_water:pumpkin_seed_milk",
+      "item": "water_collection:pumpkin_seed_milk",
       "ingredient": "minecraft:pumpkin_seeds",
       "count": 2,
       "colour": "e7d9b0",
@@ -2199,7 +2199,7 @@
     },
     {
       "name": "lemongrass_infusion",
-      "item": "better_drinking_water:lemongrass_infusion",
+      "item": "water_collection:lemongrass_infusion",
       "ingredient": "ubesdelight:lemongrass",
       "count": 1,
       "colour": "b3ce51",
@@ -2218,7 +2218,7 @@
     },
     {
       "name": "redpetal_tea",
-      "item": "better_drinking_water:redpetal_tea",
+      "item": "water_collection:redpetal_tea",
       "ingredient": "minecraft:poppy",
       "count": 1,
       "colour": "d53646",
@@ -2236,7 +2236,7 @@
     },
     {
       "name": "marshlight_infusion",
-      "item": "better_drinking_water:marshlight_infusion",
+      "item": "water_collection:marshlight_infusion",
       "ingredient": "minecraft:blue_orchid",
       "count": 1,
       "colour": "40c2ef",
@@ -2252,7 +2252,7 @@
     },
     {
       "name": "violetguard_tea",
-      "item": "better_drinking_water:violetguard_tea",
+      "item": "water_collection:violetguard_tea",
       "ingredient": "minecraft:allium",
       "count": 1,
       "colour": "bf67ce",
@@ -2268,7 +2268,7 @@
     },
     {
       "name": "clearbrook_infusion",
-      "item": "better_drinking_water:clearbrook_infusion",
+      "item": "water_collection:clearbrook_infusion",
       "ingredient": "minecraft:azure_bluet",
       "count": 1,
       "colour": "d8eaf3",
@@ -2284,7 +2284,7 @@
     },
     {
       "name": "emberpetal_tea",
-      "item": "better_drinking_water:emberpetal_tea",
+      "item": "water_collection:emberpetal_tea",
       "ingredient": "minecraft:red_tulip",
       "count": 1,
       "colour": "e3342c",
@@ -2300,7 +2300,7 @@
     },
     {
       "name": "copperpetal_tea",
-      "item": "better_drinking_water:copperpetal_tea",
+      "item": "water_collection:copperpetal_tea",
       "ingredient": "minecraft:orange_tulip",
       "count": 1,
       "colour": "e68427",
@@ -2316,7 +2316,7 @@
     },
     {
       "name": "ivorypetal_tea",
-      "item": "better_drinking_water:ivorypetal_tea",
+      "item": "water_collection:ivorypetal_tea",
       "ingredient": "minecraft:white_tulip",
       "count": 1,
       "colour": "ece8ca",
@@ -2332,7 +2332,7 @@
     },
     {
       "name": "blushpetal_tea",
-      "item": "better_drinking_water:blushpetal_tea",
+      "item": "water_collection:blushpetal_tea",
       "ingredient": "minecraft:pink_tulip",
       "count": 1,
       "colour": "ef9ab9",
@@ -2348,7 +2348,7 @@
     },
     {
       "name": "meadowrest_tea",
-      "item": "better_drinking_water:meadowrest_tea",
+      "item": "water_collection:meadowrest_tea",
       "ingredient": "minecraft:oxeye_daisy",
       "count": 1,
       "colour": "f0d258",
@@ -2364,7 +2364,7 @@
     },
     {
       "name": "bluewind_infusion",
-      "item": "better_drinking_water:bluewind_infusion",
+      "item": "water_collection:bluewind_infusion",
       "ingredient": "minecraft:cornflower",
       "count": 1,
       "colour": "4b7aea",
@@ -2380,7 +2380,7 @@
     },
     {
       "name": "sunward_tea",
-      "item": "better_drinking_water:sunward_tea",
+      "item": "water_collection:sunward_tea",
       "ingredient": "minecraft:sunflower",
       "count": 1,
       "colour": "f8c520",
@@ -2396,7 +2396,7 @@
     },
     {
       "name": "evening_lilac_tea",
-      "item": "better_drinking_water:evening_lilac_tea",
+      "item": "water_collection:evening_lilac_tea",
       "ingredient": "minecraft:lilac",
       "count": 1,
       "colour": "ba79bc",
@@ -2414,7 +2414,7 @@
     },
     {
       "name": "peony_heartcordial",
-      "item": "better_drinking_water:peony_heartcordial",
+      "item": "water_collection:peony_heartcordial",
       "ingredient": "minecraft:peony",
       "count": 1,
       "colour": "ec79b6",
@@ -2430,7 +2430,7 @@
     },
     {
       "name": "stillwater_infusion",
-      "item": "better_drinking_water:stillwater_infusion",
+      "item": "water_collection:stillwater_infusion",
       "ingredient": "hexerei:flowering_lily_pad",
       "count": 1,
       "colour": "85ba9a",
@@ -2448,7 +2448,7 @@
     },
     {
       "name": "dockside_bitter",
-      "item": "better_drinking_water:dockside_bitter",
+      "item": "water_collection:dockside_bitter",
       "ingredient": "hexerei:yellow_dock_leaves",
       "count": 1,
       "colour": "aab34a",
@@ -2466,7 +2466,7 @@
     },
     {
       "name": "dreamwalker_tea",
-      "item": "better_drinking_water:dreamwalker_tea",
+      "item": "water_collection:dreamwalker_tea",
       "ingredient": "hexerei:mugwort_leaves",
       "count": 1,
       "colour": "6d8b57",
@@ -2484,7 +2484,7 @@
     },
     {
       "name": "mandrake_fortifier",
-      "item": "better_drinking_water:mandrake_fortifier",
+      "item": "water_collection:mandrake_fortifier",
       "ingredient": "hexerei:mandrake_root",
       "count": 1,
       "colour": "a68c56",
@@ -2502,7 +2502,7 @@
     },
     {
       "name": "widows_whisper",
-      "item": "better_drinking_water:widows_whisper",
+      "item": "water_collection:widows_whisper",
       "ingredient": "minecraft:lily_of_the_valley",
       "count": 1,
       "colour": "b8d1c1",
@@ -2518,7 +2518,7 @@
     },
     {
       "name": "gravebloom_draught",
-      "item": "better_drinking_water:gravebloom_draught",
+      "item": "water_collection:gravebloom_draught",
       "ingredient": "minecraft:wither_rose",
       "count": 1,
       "colour": "57283d",
@@ -2534,7 +2534,7 @@
     },
     {
       "name": "warped_veil",
-      "item": "better_drinking_water:warped_veil",
+      "item": "water_collection:warped_veil",
       "ingredient": "minecraft:warped_fungus",
       "count": 1,
       "colour": "1aa8a0",
@@ -2550,7 +2550,7 @@
     },
     {
       "name": "summerheart_reserve",
-      "item": "better_drinking_water:summerheart_reserve",
+      "item": "water_collection:summerheart_reserve",
       "ingredient": null,
       "count": 1,
       "colour": "ed457a",
@@ -2569,7 +2569,7 @@
     },
     {
       "name": "blackwake_reserve",
-      "item": "better_drinking_water:blackwake_reserve",
+      "item": "water_collection:blackwake_reserve",
       "ingredient": null,
       "count": 1,
       "colour": "125c63",
@@ -2594,329 +2594,329 @@
       "plant": "apple",
       "ingredient": "minecraft:apple",
       "portion": 1,
-      "plain": "better_drinking_water:apple_juice",
+      "plain": "water_collection:apple_juice",
       "brew": "farmersdelight:apple_cider"
     },
     {
       "plant": "pear",
       "ingredient": "fruitsdelight:pear",
       "portion": 1,
-      "plain": "better_drinking_water:pear_juice",
-      "brew": "better_drinking_water:orchard_soother"
+      "plain": "water_collection:pear_juice",
+      "brew": "water_collection:orchard_soother"
     },
     {
       "plant": "orange",
       "ingredient": "fruitsdelight:orange",
       "portion": 1,
-      "plain": "better_drinking_water:orange_juice",
-      "brew": "better_drinking_water:suncrest_tonic"
+      "plain": "water_collection:orange_juice",
+      "brew": "water_collection:suncrest_tonic"
     },
     {
       "plant": "kiwi",
       "ingredient": "fruitsdelight:kiwi",
       "portion": 1,
-      "plain": "better_drinking_water:kiwi_juice",
-      "brew": "better_drinking_water:greenbound_fizz"
+      "plain": "water_collection:kiwi_juice",
+      "brew": "water_collection:greenbound_fizz"
     },
     {
       "plant": "mango",
       "ingredient": "fruitsdelight:mango",
       "portion": 1,
-      "plain": "better_drinking_water:mango_juice",
+      "plain": "water_collection:mango_juice",
       "brew": "fruitsdelight:mango_tea"
     },
     {
       "plant": "lychee",
       "ingredient": "fruitsdelight:lychee",
       "portion": 2,
-      "plain": "better_drinking_water:lychee_juice",
+      "plain": "water_collection:lychee_juice",
       "brew": "fruitsdelight:lychee_cherry_tea"
     },
     {
       "plant": "peach",
       "ingredient": "fruitsdelight:peach",
       "portion": 1,
-      "plain": "better_drinking_water:peach_juice",
+      "plain": "water_collection:peach_juice",
       "brew": "fruitsdelight:peach_tea"
     },
     {
       "plant": "mangosteen",
       "ingredient": "fruitsdelight:mangosteen",
       "portion": 1,
-      "plain": "better_drinking_water:mangosteen_juice",
+      "plain": "water_collection:mangosteen_juice",
       "brew": "fruitsdelight:mangosteen_tea"
     },
     {
       "plant": "hawberry",
       "ingredient": "fruitsdelight:hawberry",
       "portion": 2,
-      "plain": "better_drinking_water:hawberry_juice",
+      "plain": "water_collection:hawberry_juice",
       "brew": "fruitsdelight:hawberry_tea"
     },
     {
       "plant": "bayberry",
       "ingredient": "fruitsdelight:bayberry",
       "portion": 2,
-      "plain": "better_drinking_water:bayberry_juice",
-      "brew": "better_drinking_water:duskberry_cordial"
+      "plain": "water_collection:bayberry_juice",
+      "brew": "water_collection:duskberry_cordial"
     },
     {
       "plant": "fig",
       "ingredient": "fruitsdelight:fig",
       "portion": 1,
-      "plain": "better_drinking_water:fig_juice",
-      "brew": "better_drinking_water:featherfall_nectar"
+      "plain": "water_collection:fig_juice",
+      "brew": "water_collection:featherfall_nectar"
     },
     {
       "plant": "persimmon",
       "ingredient": "fruitsdelight:persimmon",
       "portion": 1,
-      "plain": "better_drinking_water:persimmon_juice",
-      "brew": "better_drinking_water:embergold_tonic"
+      "plain": "water_collection:persimmon_juice",
+      "brew": "water_collection:embergold_tonic"
     },
     {
       "plant": "durian",
       "ingredient": "fruitsdelight:durian_flesh",
       "portion": 1,
-      "plain": "better_drinking_water:durian_juice",
-      "brew": "better_drinking_water:thornhide_brew"
+      "plain": "water_collection:durian_juice",
+      "brew": "water_collection:thornhide_brew"
     },
     {
       "plant": "blueberry",
       "ingredient": "fruitsdelight:blueberry",
       "portion": 2,
-      "plain": "better_drinking_water:blueberry_juice",
-      "brew": "better_drinking_water:bluehour_cordial"
+      "plain": "water_collection:blueberry_juice",
+      "brew": "water_collection:bluehour_cordial"
     },
     {
       "plant": "cranberry",
       "ingredient": "fruitsdelight:cranberry",
       "portion": 2,
-      "plain": "better_drinking_water:cranberry_juice",
-      "brew": "better_drinking_water:bogclear_tonic"
+      "plain": "water_collection:cranberry_juice",
+      "brew": "water_collection:bogclear_tonic"
     },
     {
       "plant": "sweet_berry",
       "ingredient": "minecraft:sweet_berries",
       "portion": 2,
-      "plain": "better_drinking_water:sweet_berry_juice",
-      "brew": "better_drinking_water:bramblefoot_fizz"
+      "plain": "water_collection:sweet_berry_juice",
+      "brew": "water_collection:bramblefoot_fizz"
     },
     {
       "plant": "glow_berry",
       "ingredient": "minecraft:glow_berries",
       "portion": 2,
-      "plain": "better_drinking_water:glow_berry_juice",
+      "plain": "water_collection:glow_berry_juice",
       "brew": "brewinandchewin:glittering_grenadine"
     },
     {
       "plant": "mulberry",
       "ingredient": "upgrade_aquatic:mulberry",
       "portion": 2,
-      "plain": "better_drinking_water:mulberry_juice",
-      "brew": "better_drinking_water:blackbough_cordial"
+      "plain": "water_collection:mulberry_juice",
+      "brew": "water_collection:blackbough_cordial"
     },
     {
       "plant": "sourceberry",
       "ingredient": "ars_nouveau:sourceberry_bush",
       "portion": 2,
-      "plain": "better_drinking_water:sourceberry_juice",
-      "brew": "better_drinking_water:spellbloom_tonic"
+      "plain": "water_collection:sourceberry_juice",
+      "brew": "water_collection:spellbloom_tonic"
     },
     {
       "plant": "skyberry",
       "ingredient": "aether:blue_berry",
       "portion": 2,
-      "plain": "better_drinking_water:skyberry_juice",
-      "brew": "better_drinking_water:cloudbreak_cordial"
+      "plain": "water_collection:skyberry_juice",
+      "brew": "water_collection:cloudbreak_cordial"
     },
     {
       "plant": "grimberry",
       "ingredient": "the_deep_void:grimberry",
       "portion": 2,
-      "plain": "better_drinking_water:grimberry_juice",
-      "brew": "better_drinking_water:grimberry_rush"
+      "plain": "water_collection:grimberry_juice",
+      "brew": "water_collection:grimberry_rush"
     },
     {
       "plant": "lemon",
       "ingredient": "fruitsdelight:lemon",
       "portion": 1,
-      "plain": "better_drinking_water:lemon_juice",
-      "brew": "better_drinking_water:bittergold_tonic"
+      "plain": "water_collection:lemon_juice",
+      "brew": "water_collection:bittergold_tonic"
     },
     {
       "plant": "pineapple",
       "ingredient": "fruitsdelight:pineapple_slice",
       "portion": 2,
-      "plain": "better_drinking_water:pineapple_juice",
-      "brew": "better_drinking_water:goldrush_fizz"
+      "plain": "water_collection:pineapple_juice",
+      "brew": "water_collection:goldrush_fizz"
     },
     {
       "plant": "melon",
       "ingredient": "minecraft:melon_slice",
       "portion": 2,
-      "plain": "better_drinking_water:melon_juice",
-      "brew": "better_drinking_water:summerheart_cordial"
+      "plain": "water_collection:melon_juice",
+      "brew": "water_collection:summerheart_cordial"
     },
     {
       "plant": "hamimelon",
       "ingredient": "fruitsdelight:hamimelon_slice",
       "portion": 2,
-      "plain": "better_drinking_water:hamimelon_juice",
-      "brew": "better_drinking_water:dawnheart_cordial"
+      "plain": "water_collection:hamimelon_juice",
+      "brew": "water_collection:dawnheart_cordial"
     },
     {
       "plant": "chorus",
       "ingredient": "minecraft:chorus_fruit",
       "portion": 1,
-      "plain": "better_drinking_water:chorus_juice",
-      "brew": "better_drinking_water:voidstep_elixir"
+      "plain": "water_collection:chorus_juice",
+      "brew": "water_collection:voidstep_elixir"
     },
     {
       "plant": "enchanted_skyberry",
       "ingredient": "aether:enchanted_berry",
       "portion": 2,
-      "plain": "better_drinking_water:enchanted_skyberry_juice",
-      "brew": "better_drinking_water:enchanted_cloudbreak"
+      "plain": "water_collection:enchanted_skyberry_juice",
+      "brew": "water_collection:enchanted_cloudbreak"
     },
     {
       "plant": "torchberry",
       "ingredient": "twilightforest:torchberries",
       "portion": 2,
-      "plain": "better_drinking_water:torchberry_juice",
-      "brew": "better_drinking_water:torchlight_tonic"
+      "plain": "water_collection:torchberry_juice",
+      "brew": "water_collection:torchlight_tonic"
     },
     {
       "plant": "belladonna",
       "ingredient": "hexerei:belladonna_berries",
       "portion": 2,
-      "plain": "better_drinking_water:belladonna_juice",
-      "brew": "better_drinking_water:nightshade_veil"
+      "plain": "water_collection:belladonna_juice",
+      "brew": "water_collection:nightshade_veil"
     },
     {
       "plant": "coffee_cherry",
       "ingredient": "farmersrespite:coffee_berries",
       "portion": 2,
-      "plain": "better_drinking_water:coffee_cherry_juice",
-      "brew": "better_drinking_water:cascara_tonic"
+      "plain": "water_collection:coffee_cherry_juice",
+      "brew": "water_collection:cascara_tonic"
     },
     {
       "plant": "rose_hip",
       "ingredient": "farmersrespite:rose_hips",
       "portion": 2,
-      "plain": "better_drinking_water:rose_hip_juice",
+      "plain": "water_collection:rose_hip_juice",
       "brew": "farmersrespite:rose_hip_tea"
     },
     {
       "plant": "white_apple",
       "ingredient": "aether:white_apple",
       "portion": 1,
-      "plain": "better_drinking_water:white_apple_juice",
-      "brew": "better_drinking_water:cloudwhite_remedy"
+      "plain": "water_collection:white_apple_juice",
+      "brew": "water_collection:cloudwhite_remedy"
     },
     {
       "plant": "firethorn",
       "ingredient": "goety:firethorn_berries",
       "portion": 2,
-      "plain": "better_drinking_water:firethorn_juice",
-      "brew": "better_drinking_water:firethorn_guard"
+      "plain": "water_collection:firethorn_juice",
+      "brew": "water_collection:firethorn_guard"
     },
     {
       "plant": "coconut",
       "ingredient": "natures_spirit:coconut_half",
       "portion": 2,
-      "plain": "better_drinking_water:coconut_juice",
-      "brew": "better_drinking_water:palmshelter_cordial"
+      "plain": "water_collection:coconut_juice",
+      "brew": "water_collection:palmshelter_cordial"
     },
     {
       "plant": "olive",
       "ingredient": "natures_spirit:olives",
       "portion": 2,
-      "plain": "better_drinking_water:olive_juice",
-      "brew": "better_drinking_water:groveguard_tonic"
+      "plain": "water_collection:olive_juice",
+      "brew": "water_collection:groveguard_tonic"
     },
     {
       "plant": "salmonberry",
       "ingredient": "regions_unexplored:salmonberry",
       "portion": 2,
-      "plain": "better_drinking_water:salmonberry_juice",
-      "brew": "better_drinking_water:salmonberry_cordial"
+      "plain": "water_collection:salmonberry_juice",
+      "brew": "water_collection:salmonberry_cordial"
     },
     {
       "plant": "duskmelon",
       "ingredient": "regions_unexplored:duskmelon_slice",
       "portion": 2,
-      "plain": "better_drinking_water:duskmelon_juice",
-      "brew": "better_drinking_water:duskmelon_tonic"
+      "plain": "water_collection:duskmelon_juice",
+      "brew": "water_collection:duskmelon_tonic"
     },
     {
       "plant": "earlight",
       "ingredient": "regions_unexplored:hanging_earlight_fruit",
       "portion": 1,
-      "plain": "better_drinking_water:earlight_juice",
-      "brew": "better_drinking_water:earlight_kvass"
+      "plain": "water_collection:earlight_juice",
+      "brew": "water_collection:earlight_kvass"
     },
     {
       "plant": "carrot",
       "ingredient": "minecraft:carrot",
       "portion": 1,
-      "plain": "better_drinking_water:carrot_juice",
-      "brew": "better_drinking_water:goldeneye_tonic"
+      "plain": "water_collection:carrot_juice",
+      "brew": "water_collection:goldeneye_tonic"
     },
     {
       "plant": "desert_turnip",
       "ingredient": "natures_spirit:desert_turnip",
       "portion": 1,
-      "plain": "better_drinking_water:desert_turnip_juice",
-      "brew": "better_drinking_water:duneward_kvass"
+      "plain": "water_collection:desert_turnip_juice",
+      "brew": "water_collection:duneward_kvass"
     },
     {
       "plant": "corn",
       "ingredient": "fallout_wastelands_:corn",
       "portion": 1,
-      "plain": "better_drinking_water:corn_milk",
-      "brew": "better_drinking_water:sungrain_kvass"
+      "plain": "water_collection:corn_milk",
+      "brew": "water_collection:sungrain_kvass"
     },
     {
       "plant": "beetroot",
       "ingredient": "minecraft:beetroot",
       "portion": 1,
-      "plain": "better_drinking_water:beetroot_juice",
+      "plain": "water_collection:beetroot_juice",
       "brew": "brewinandchewin:strongroot_ale"
     },
     {
       "plant": "tomato",
       "ingredient": "farmersdelight:tomato",
       "portion": 1,
-      "plain": "better_drinking_water:tomato_juice",
+      "plain": "water_collection:tomato_juice",
       "brew": "brewinandchewin:bloody_mary"
     },
     {
       "plant": "cabbage",
       "ingredient": "farmersdelight:cabbage_leaf",
       "portion": 2,
-      "plain": "better_drinking_water:cabbage_juice",
-      "brew": "better_drinking_water:greenward_kvass"
+      "plain": "water_collection:cabbage_juice",
+      "brew": "water_collection:greenward_kvass"
     },
     {
       "plant": "onion",
       "ingredient": "farmersdelight:onion",
       "portion": 1,
-      "plain": "better_drinking_water:onion_juice",
-      "brew": "better_drinking_water:hearthroot_infusion"
+      "plain": "water_collection:onion_juice",
+      "brew": "water_collection:hearthroot_infusion"
     },
     {
       "plant": "garlic",
       "ingredient": "ubesdelight:garlic",
       "portion": 1,
-      "plain": "better_drinking_water:garlic_juice",
-      "brew": "better_drinking_water:whiteclove_tonic"
+      "plain": "water_collection:garlic_juice",
+      "brew": "water_collection:whiteclove_tonic"
     },
     {
       "plant": "potato",
       "ingredient": "minecraft:potato",
       "portion": 1,
-      "plain": "better_drinking_water:potato_juice",
+      "plain": "water_collection:potato_juice",
       "brew": "brewinandchewin:vodka",
       "route": "native processed-starch vodka / actual milk-and-tea preparation retained"
     },
@@ -2924,176 +2924,176 @@
       "plant": "wheat",
       "ingredient": "minecraft:wheat",
       "portion": 1,
-      "plain": "better_drinking_water:wheat_milk",
+      "plain": "water_collection:wheat_milk",
       "brew": "brewinandchewin:beer"
     },
     {
       "plant": "rice",
       "ingredient": "farmersdelight:rice",
       "portion": 1,
-      "plain": "better_drinking_water:rice_milk",
+      "plain": "water_collection:rice_milk",
       "brew": "brewinandchewin:rice_wine"
     },
     {
       "plant": "pumpkin",
       "ingredient": "farmersdelight:pumpkin_slice",
       "portion": 2,
-      "plain": "better_drinking_water:pumpkin_juice",
-      "brew": "better_drinking_water:harvestgold_brew"
+      "plain": "water_collection:pumpkin_juice",
+      "brew": "water_collection:harvestgold_brew"
     },
     {
       "plant": "cane",
       "ingredient": "minecraft:sugar_cane",
       "portion": 1,
-      "plain": "better_drinking_water:cane_juice",
-      "brew": "better_drinking_water:canefire_brew"
+      "plain": "water_collection:cane_juice",
+      "brew": "water_collection:canefire_brew"
     },
     {
       "plant": "kelp",
       "ingredient": "minecraft:kelp",
       "portion": 2,
-      "plain": "better_drinking_water:kelp_juice",
-      "brew": "better_drinking_water:tideward_infusion"
+      "plain": "water_collection:kelp_juice",
+      "brew": "water_collection:tideward_infusion"
     },
     {
       "plant": "ginger",
       "ingredient": "ubesdelight:ginger",
       "portion": 1,
-      "plain": "better_drinking_water:ginger_juice",
-      "brew": "better_drinking_water:hearthfire_ginger_tea"
+      "plain": "water_collection:ginger_juice",
+      "brew": "water_collection:hearthfire_ginger_tea"
     },
     {
       "plant": "ube",
       "ingredient": "ubesdelight:ube",
       "portion": 1,
-      "plain": "better_drinking_water:ube_milk",
+      "plain": "water_collection:ube_milk",
       "brew": "ubesdelight:milk_tea_ube",
       "route": "native processed-starch vodka / actual milk-and-tea preparation retained"
     },
     {
       "plant": "ubesdelight:lemongrass",
       "plain": null,
-      "brew": "better_drinking_water:lemongrass_infusion",
+      "brew": "water_collection:lemongrass_infusion",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:poppy",
       "plain": null,
-      "brew": "better_drinking_water:redpetal_tea",
+      "brew": "water_collection:redpetal_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:blue_orchid",
       "plain": null,
-      "brew": "better_drinking_water:marshlight_infusion",
+      "brew": "water_collection:marshlight_infusion",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:allium",
       "plain": null,
-      "brew": "better_drinking_water:violetguard_tea",
+      "brew": "water_collection:violetguard_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:azure_bluet",
       "plain": null,
-      "brew": "better_drinking_water:clearbrook_infusion",
+      "brew": "water_collection:clearbrook_infusion",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:red_tulip",
       "plain": null,
-      "brew": "better_drinking_water:emberpetal_tea",
+      "brew": "water_collection:emberpetal_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:orange_tulip",
       "plain": null,
-      "brew": "better_drinking_water:copperpetal_tea",
+      "brew": "water_collection:copperpetal_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:white_tulip",
       "plain": null,
-      "brew": "better_drinking_water:ivorypetal_tea",
+      "brew": "water_collection:ivorypetal_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:pink_tulip",
       "plain": null,
-      "brew": "better_drinking_water:blushpetal_tea",
+      "brew": "water_collection:blushpetal_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:oxeye_daisy",
       "plain": null,
-      "brew": "better_drinking_water:meadowrest_tea",
+      "brew": "water_collection:meadowrest_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:cornflower",
       "plain": null,
-      "brew": "better_drinking_water:bluewind_infusion",
+      "brew": "water_collection:bluewind_infusion",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:sunflower",
       "plain": null,
-      "brew": "better_drinking_water:sunward_tea",
+      "brew": "water_collection:sunward_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:lilac",
       "plain": null,
-      "brew": "better_drinking_water:evening_lilac_tea",
+      "brew": "water_collection:evening_lilac_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:peony",
       "plain": null,
-      "brew": "better_drinking_water:peony_heartcordial",
+      "brew": "water_collection:peony_heartcordial",
       "route": "heated kettle infusion"
     },
     {
       "plant": "hexerei:flowering_lily_pad",
       "plain": null,
-      "brew": "better_drinking_water:stillwater_infusion",
+      "brew": "water_collection:stillwater_infusion",
       "route": "heated kettle infusion"
     },
     {
       "plant": "hexerei:yellow_dock_leaves",
       "plain": null,
-      "brew": "better_drinking_water:dockside_bitter",
+      "brew": "water_collection:dockside_bitter",
       "route": "heated kettle infusion"
     },
     {
       "plant": "hexerei:mugwort_leaves",
       "plain": null,
-      "brew": "better_drinking_water:dreamwalker_tea",
+      "brew": "water_collection:dreamwalker_tea",
       "route": "heated kettle infusion"
     },
     {
       "plant": "hexerei:mandrake_root",
       "plain": null,
-      "brew": "better_drinking_water:mandrake_fortifier",
+      "brew": "water_collection:mandrake_fortifier",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:lily_of_the_valley",
       "plain": null,
-      "brew": "better_drinking_water:widows_whisper",
+      "brew": "water_collection:widows_whisper",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:wither_rose",
       "plain": null,
-      "brew": "better_drinking_water:gravebloom_draught",
+      "brew": "water_collection:gravebloom_draught",
       "route": "heated kettle infusion"
     },
     {
       "plant": "minecraft:warped_fungus",
       "plain": null,
-      "brew": "better_drinking_water:warped_veil",
+      "brew": "water_collection:warped_veil",
       "route": "heated kettle infusion"
     },
     {

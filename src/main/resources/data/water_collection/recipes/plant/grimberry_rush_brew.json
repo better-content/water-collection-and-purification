@@ -1,0 +1,29 @@
+{
+  "type": "brewinandchewin:fermenting",
+  "basefluid": {
+    "fluid": "water_collection:grimberry_juice",
+    "count": 1000
+  },
+  "ingredients": [
+    {
+      "item": "minecraft:wither_rose"
+    }
+  ],
+  "result": {
+    "fluid": "water_collection:grimberry_rush",
+    "count": 1000
+  },
+  "fermentingtime": 9600,
+  "temperature": 3,
+  "experience": 0.5,
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    },
+    {
+      "type": "forge:mod_loaded",
+      "modid": "the_deep_void"
+    }
+  ]
+}

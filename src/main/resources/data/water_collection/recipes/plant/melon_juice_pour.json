@@ -1,0 +1,16 @@
+{
+  "type": "brewinandchewin:keg_pouring",
+  "fluid": "water_collection:melon_juice",
+  "amount": 250,
+  "filling": true,
+  "strict": false,
+  "output": {
+    "item": "water_collection:melon_juice"
+  },
+  "conditions": [
+    {
+      "type": "forge:mod_loaded",
+      "modid": "brewinandchewin"
+    }
+  ]
+}

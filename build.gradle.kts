@@ -11,7 +11,7 @@ plugins {
     id("org.spongepowered.mixin") version "0.7.38"
 }
 
-group = "com.bettercontent"
+group = "com.goodcontent"
 version = property("mod_version") as String
 base {
     archivesName.set(property("artifact_name") as String)
@@ -30,7 +30,7 @@ val authoredRespiteOverrides = listOf(
     "recipes/filling/water_cup.json", "recipes/pouring/water_cup.json",
     "recipes/emptying/water_cup.json", "loot_tables/blocks/kettle.json",
     "advancements/main/stunt_tea_bush.json"
-).associateWith { file("../../better-content-modpack/kubejs/data/farmersrespite/$it") }
+).associateWith { file("../../good-content-modpack/kubejs/data/farmersrespite/$it") }
 tasks.named<ProcessResources>(nativeFixture.processResourcesTaskName) {
     authoredRespiteOverrides.forEach { (relative, authored) ->
         from(authored) { into("data/farmersrespite/${relative.substringBeforeLast('/')}") }
@@ -85,7 +85,7 @@ if (!kcSnapshot.isFile) Files.write(kcSnapshot.toPath(), kcBytes)
 else check(kcSnapshot.readBytes().contentEquals(kcBytes)) { "Corrupted pinned KC snapshot" }
 
 repositories {
-    flatDir { dirs(kcDirectory); content { includeGroup("bettercontent.kc.local") } }
+    flatDir { dirs(kcDirectory); content { includeGroup("goodcontent.kc.local") } }
     maven("https://maven.minecraftforge.net")
     maven("https://maven.createmod.net")
     maven("https://maven.ithundxr.dev/mirror")
@@ -100,10 +100,10 @@ repositories {
 
 dependencies {
     minecraft("net.minecraftforge:forge:${property("minecraft_version")}-${property("forge_version")}")
-    compileOnly(fg.deobf("bettercontent.kc.local:kaleidoscope-cookery:$kcHash"))
+    compileOnly(fg.deobf("goodcontent.kc.local:kaleidoscope-cookery:$kcHash"))
     val physiologyClasses = providers.gradleProperty("physiologyCompileClasses").orNull
-        ?: "../better-survival-physiology/build/classes/java/main"
-    check(file(physiologyClasses).resolve("com/bettercontent/bettersurvivalphysiology/api/BeverageProfiles.class").isFile) {
+        ?: "../diet-nutrition-and-metabolism/build/classes/java/main"
+    check(file(physiologyClasses).resolve("com/goodcontent/nutritionandmetabolism/api/BeverageProfiles.class").isFile) {
         "Compile Physiology first or bind -PphysiologyCompileClasses=/absolute/classes/path"
     }
     compileOnly(files(physiologyClasses))
@@ -113,7 +113,7 @@ dependencies {
     // Existing Spice native-placed completion event; source-only compiled classes, never a packaged JAR.
     val placedSpiceClasses = providers.gradleProperty("typedSpiceCompileClasses").orNull
         ?: throw GradleException("Bind compiled Spice API via -PtypedSpiceCompileClasses=/absolute/classes/path")
-    check(file(placedSpiceClasses).resolve("com/bettercontent/betterspicyfarmers/api/event/NativePlacedServingEvent.class").isFile) {
+    check(file(placedSpiceClasses).resolve("com/goodcontent/spicesandseasoning/api/event/NativePlacedServingEvent.class").isFile) {
         "Missing compiled native placed-serving event: $placedSpiceClasses"
     }
     compileOnly(files(placedSpiceClasses))
@@ -168,7 +168,7 @@ tasks.named<Jar>("jar") {
     dependsOn(tasks.named("compileJava"))
     duplicatesStrategy = DuplicatesStrategy.EXCLUDE
     from(layout.buildDirectory.file("tmp/compileJava/compileJava-refmap.json")) {
-        rename { "better_drinking_water.refmap.json" }
+        rename { "water_collection.refmap.json" }
     }
     finalizedBy("reobfJar")
 }
@@ -283,8 +283,8 @@ tasks.processResources {
 }
 
 mixin {
-    add(sourceSets.main.get(), "better_drinking_water.refmap.json")
-    config("better_drinking_water.mixins.json")
+    add(sourceSets.main.get(), "water_collection.refmap.json")
+    config("water_collection.mixins.json")
 }
 
 apply(from = "gradle/native-compat-providers.gradle")

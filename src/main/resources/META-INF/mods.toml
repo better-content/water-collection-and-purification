@@ -26,7 +26,7 @@ versionRange="[1.20.1-1.4.0,1.20.1-1.5.0)"
 ordering="AFTER"
 side="BOTH"
 [[dependencies.${mod_id}]]
-modId="better_survival_physiology"
+modId="nutrition_and_metabolism"
 mandatory=false
 versionRange="[0.1.1,)"
 ordering="AFTER"

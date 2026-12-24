@@ -13,7 +13,7 @@
       "serving_mb": 1000
     },
     {
-      "id": "better_drinking_water:apple_juice",
+      "id": "water_collection:apple_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -24,7 +24,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:bayberry_juice",
+      "id": "water_collection:bayberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -35,7 +35,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:beetroot_juice",
+      "id": "water_collection:beetroot_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -46,7 +46,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:belladonna_juice",
+      "id": "water_collection:belladonna_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -64,7 +64,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:bittergold_tonic",
+      "id": "water_collection:bittergold_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -82,7 +82,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:blackbough_cordial",
+      "id": "water_collection:blackbough_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -100,7 +100,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:blackwake_reserve",
+      "id": "water_collection:blackwake_reserve",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -124,7 +124,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:blueberry_juice",
+      "id": "water_collection:blueberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -135,7 +135,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:bluehour_cordial",
+      "id": "water_collection:bluehour_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -153,7 +153,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:bluewind_infusion",
+      "id": "water_collection:bluewind_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -171,7 +171,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:blushpetal_tea",
+      "id": "water_collection:blushpetal_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -189,7 +189,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:bogclear_tonic",
+      "id": "water_collection:bogclear_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -200,7 +200,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:bramblefoot_fizz",
+      "id": "water_collection:bramblefoot_fizz",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -218,7 +218,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:cabbage_juice",
+      "id": "water_collection:cabbage_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -229,7 +229,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:cane_juice",
+      "id": "water_collection:cane_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -240,7 +240,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:canefire_brew",
+      "id": "water_collection:canefire_brew",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -258,7 +258,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:carrot_juice",
+      "id": "water_collection:carrot_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -269,7 +269,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:cascara_tonic",
+      "id": "water_collection:cascara_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -287,7 +287,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:chorus_juice",
+      "id": "water_collection:chorus_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -298,7 +298,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:clearbrook_infusion",
+      "id": "water_collection:clearbrook_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -316,7 +316,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:cloudbreak_cordial",
+      "id": "water_collection:cloudbreak_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -334,7 +334,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:cloudwhite_remedy",
+      "id": "water_collection:cloudwhite_remedy",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -352,7 +352,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:coconut_juice",
+      "id": "water_collection:coconut_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -363,7 +363,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:coconut_milk",
+      "id": "water_collection:coconut_milk",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -374,7 +374,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:coffee_cherry_juice",
+      "id": "water_collection:coffee_cherry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -385,7 +385,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:copperpetal_tea",
+      "id": "water_collection:copperpetal_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -403,7 +403,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:corn_milk",
+      "id": "water_collection:corn_milk",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -414,7 +414,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:cranberry_juice",
+      "id": "water_collection:cranberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -425,7 +425,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:dawnheart_cordial",
+      "id": "water_collection:dawnheart_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -443,7 +443,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:desert_turnip_juice",
+      "id": "water_collection:desert_turnip_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -454,7 +454,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:dockside_bitter",
+      "id": "water_collection:dockside_bitter",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -465,7 +465,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:dreamwalker_tea",
+      "id": "water_collection:dreamwalker_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -489,7 +489,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:duneward_kvass",
+      "id": "water_collection:duneward_kvass",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -507,7 +507,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:durian_juice",
+      "id": "water_collection:durian_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -518,7 +518,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:duskberry_cordial",
+      "id": "water_collection:duskberry_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -536,7 +536,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:duskmelon_juice",
+      "id": "water_collection:duskmelon_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -547,7 +547,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:duskmelon_tonic",
+      "id": "water_collection:duskmelon_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -565,7 +565,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:earlight_juice",
+      "id": "water_collection:earlight_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -576,7 +576,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:earlight_kvass",
+      "id": "water_collection:earlight_kvass",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -594,7 +594,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:embergold_tonic",
+      "id": "water_collection:embergold_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -612,7 +612,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:emberpetal_tea",
+      "id": "water_collection:emberpetal_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -630,7 +630,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:enchanted_cloudbreak",
+      "id": "water_collection:enchanted_cloudbreak",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -654,7 +654,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:enchanted_skyberry_juice",
+      "id": "water_collection:enchanted_skyberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -665,7 +665,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:evening_lilac_tea",
+      "id": "water_collection:evening_lilac_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -683,7 +683,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:featherfall_nectar",
+      "id": "water_collection:featherfall_nectar",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -701,7 +701,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:fig_juice",
+      "id": "water_collection:fig_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -712,7 +712,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:firethorn_guard",
+      "id": "water_collection:firethorn_guard",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -730,7 +730,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:firethorn_juice",
+      "id": "water_collection:firethorn_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -741,7 +741,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:garlic_juice",
+      "id": "water_collection:garlic_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -752,7 +752,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:ginger_juice",
+      "id": "water_collection:ginger_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -763,7 +763,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:glow_berry_juice",
+      "id": "water_collection:glow_berry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -774,7 +774,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:goldeneye_tonic",
+      "id": "water_collection:goldeneye_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -792,7 +792,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:goldrush_fizz",
+      "id": "water_collection:goldrush_fizz",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -810,7 +810,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:gravebloom_draught",
+      "id": "water_collection:gravebloom_draught",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -834,7 +834,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:greenbound_fizz",
+      "id": "water_collection:greenbound_fizz",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -852,7 +852,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:greenward_kvass",
+      "id": "water_collection:greenward_kvass",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -870,7 +870,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:grimberry_juice",
+      "id": "water_collection:grimberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -881,7 +881,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:grimberry_rush",
+      "id": "water_collection:grimberry_rush",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -899,7 +899,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:groveguard_tonic",
+      "id": "water_collection:groveguard_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -917,7 +917,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:hamimelon_juice",
+      "id": "water_collection:hamimelon_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -928,7 +928,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:harvestgold_brew",
+      "id": "water_collection:harvestgold_brew",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -946,7 +946,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:hawberry_juice",
+      "id": "water_collection:hawberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -957,7 +957,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:hearthfire_ginger_tea",
+      "id": "water_collection:hearthfire_ginger_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -968,7 +968,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:hearthroot_infusion",
+      "id": "water_collection:hearthroot_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -979,7 +979,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:ivorypetal_tea",
+      "id": "water_collection:ivorypetal_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -997,7 +997,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:kelp_juice",
+      "id": "water_collection:kelp_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1008,7 +1008,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:kiwi_juice",
+      "id": "water_collection:kiwi_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1019,7 +1019,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:lemon_juice",
+      "id": "water_collection:lemon_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1030,7 +1030,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:lemongrass_infusion",
+      "id": "water_collection:lemongrass_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1048,7 +1048,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:lychee_juice",
+      "id": "water_collection:lychee_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1059,7 +1059,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:mandrake_fortifier",
+      "id": "water_collection:mandrake_fortifier",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1083,7 +1083,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:mango_juice",
+      "id": "water_collection:mango_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1094,7 +1094,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:mangosteen_juice",
+      "id": "water_collection:mangosteen_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1105,7 +1105,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:marshlight_infusion",
+      "id": "water_collection:marshlight_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1123,7 +1123,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:meadowrest_tea",
+      "id": "water_collection:meadowrest_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1141,7 +1141,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:melon_juice",
+      "id": "water_collection:melon_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1152,7 +1152,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:mulberry_juice",
+      "id": "water_collection:mulberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1163,7 +1163,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:nightshade_veil",
+      "id": "water_collection:nightshade_veil",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1187,7 +1187,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:olive_juice",
+      "id": "water_collection:olive_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1198,7 +1198,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:onion_juice",
+      "id": "water_collection:onion_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1209,7 +1209,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:orange_juice",
+      "id": "water_collection:orange_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1220,7 +1220,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:orchard_soother",
+      "id": "water_collection:orchard_soother",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1238,7 +1238,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:palmshelter_cordial",
+      "id": "water_collection:palmshelter_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1256,7 +1256,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:peach_juice",
+      "id": "water_collection:peach_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1267,7 +1267,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:pear_juice",
+      "id": "water_collection:pear_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1278,7 +1278,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:peony_heartcordial",
+      "id": "water_collection:peony_heartcordial",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1296,7 +1296,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:persimmon_juice",
+      "id": "water_collection:persimmon_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1307,7 +1307,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:pineapple_juice",
+      "id": "water_collection:pineapple_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1318,7 +1318,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:potato_juice",
+      "id": "water_collection:potato_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1329,7 +1329,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:pumpkin_juice",
+      "id": "water_collection:pumpkin_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1340,7 +1340,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:pumpkin_seed_milk",
+      "id": "water_collection:pumpkin_seed_milk",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1351,7 +1351,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:redpetal_tea",
+      "id": "water_collection:redpetal_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1369,7 +1369,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:rice_milk",
+      "id": "water_collection:rice_milk",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1380,7 +1380,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:rose_hip_juice",
+      "id": "water_collection:rose_hip_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1391,7 +1391,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:salmonberry_cordial",
+      "id": "water_collection:salmonberry_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1409,7 +1409,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:salmonberry_juice",
+      "id": "water_collection:salmonberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1420,7 +1420,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:skyberry_juice",
+      "id": "water_collection:skyberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1431,7 +1431,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:sourceberry_juice",
+      "id": "water_collection:sourceberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1442,7 +1442,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:spellbloom_tonic",
+      "id": "water_collection:spellbloom_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1453,7 +1453,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:stillwater_infusion",
+      "id": "water_collection:stillwater_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1471,7 +1471,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:summerheart_cordial",
+      "id": "water_collection:summerheart_cordial",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1482,7 +1482,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:summerheart_reserve",
+      "id": "water_collection:summerheart_reserve",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1493,7 +1493,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:suncrest_tonic",
+      "id": "water_collection:suncrest_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1511,7 +1511,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:sungrain_kvass",
+      "id": "water_collection:sungrain_kvass",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1529,7 +1529,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:sunward_tea",
+      "id": "water_collection:sunward_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1547,7 +1547,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:sweet_berry_juice",
+      "id": "water_collection:sweet_berry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1558,7 +1558,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:thornhide_brew",
+      "id": "water_collection:thornhide_brew",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1582,7 +1582,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:tideward_infusion",
+      "id": "water_collection:tideward_infusion",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1600,7 +1600,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:tomato_juice",
+      "id": "water_collection:tomato_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1611,7 +1611,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:torchberry_juice",
+      "id": "water_collection:torchberry_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1622,7 +1622,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:torchlight_tonic",
+      "id": "water_collection:torchlight_tonic",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1640,7 +1640,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:ube_milk",
+      "id": "water_collection:ube_milk",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1651,7 +1651,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:violetguard_tea",
+      "id": "water_collection:violetguard_tea",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1662,7 +1662,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:voidstep_elixir",
+      "id": "water_collection:voidstep_elixir",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1680,7 +1680,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:warped_veil",
+      "id": "water_collection:warped_veil",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1704,7 +1704,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:wheat_milk",
+      "id": "water_collection:wheat_milk",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1715,7 +1715,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:white_apple_juice",
+      "id": "water_collection:white_apple_juice",
       "hydration": 3,
       "quenching": 4,
       "remainder": "minecraft:glass_bottle",
@@ -1726,7 +1726,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:whiteclove_tonic",
+      "id": "water_collection:whiteclove_tonic",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
@@ -1737,7 +1737,7 @@
       "serving_mb": 250
     },
     {
-      "id": "better_drinking_water:widows_whisper",
+      "id": "water_collection:widows_whisper",
       "hydration": 4,
       "quenching": 5,
       "remainder": "minecraft:glass_bottle",
