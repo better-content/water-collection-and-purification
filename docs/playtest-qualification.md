@@ -1,4 +1,4 @@
-# Water Collection & Purification — playtest qualification (source inventory; not a pack pass)
+# Thirst Was Taken: Water Collection & Purification — playtest qualification (source inventory; not a pack pass)
 
 **Primary shipped promise.** In a Thirst + Curios installation, players can obtain and purify ordinary water, drink it manually or equip supported filled vessels in a `water` Curios slot for automatic paid hydration, keep unfinished water credit across swaps/reconnects, and receive the correct empty vessel without duplication. Thirst depletion is owned by the native Thirst capability, not by this mod. For water, untagged/legacy purity 0–2 is dirty; only exact purity 3 is purified. Shift-clicking a dirty water bottle moves it between inventory and hotbar instead of equipping it. Manual placement still works. Non-water hydration is treated as purified without removing the drink’s own effects. This inventory describes source contracts and authored checks, **not successful execution of these new tests or of the full pack**.
 
