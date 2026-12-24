@@ -287,4 +287,8 @@ mixin {
     config("water_collection.mixins.json")
 }
 
-apply(from = "gradle/native-compat-providers.gradle")
+// The production JAR has no nativeFixtureRuntimeOnly inputs. Requiring the fixture
+// here creates a bootstrap cycle: Compat needs Heat, which needs this JAR.
+if (gradle.startParameter.taskNames != listOf("stageRuntimeJar")) {
+    apply(from = "gradle/native-compat-providers.gradle")
+}
